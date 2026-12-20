@@ -64,7 +64,8 @@ Screenshots am besten 390 × 844 Pixel (oder doppelt so groß) im Hochformat.
 ## Avatar und Promovideo
 
 - **Avatar:** Bild nach `src/media/` legen (quadratisch, mindestens 800 × 800) und in `content/site.json`
-  unter `developer.avatar` eintragen. Aktuell ist dort ein Platzhalter (`karl-avatar.svg`).
+  unter `developer.avatar` eintragen. Aktuell: `media/karl-avatar.webp` (800 × 800, auf den Kreis zugeschnitten).
 - **Promovideo:** MP4 (H.264) nach `src/media/apps/lebenssimulator/promo.mp4` legen, dazu ein Standbild
-  `promo-poster.jpg`. Fehlt das Video, zeigt die Homepage stattdessen „Das Video ist gerade in Arbeit“.
+  `promo-poster.jpg`. Das aktuelle Video (Version 23): animierter Hintergrund und Musik von Higgsfield,
+  Screens und Texte mit ffmpeg darübergelegt. Fehlt das Video, zeigt die Homepage stattdessen „Das Video ist gerade in Arbeit“.
   Video unter ca. 30 MB halten, sonst wird das Repository schwer.

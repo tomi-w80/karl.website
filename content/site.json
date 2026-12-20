@@ -4,8 +4,8 @@
   "description": "Apps von Karl Warnecke – zum Spielen direkt im Browser und zum Installieren auf dem Handy.",
   "developer": {
     "name": "Karl",
-    "avatar": "media/karl-avatar.svg",
-    "avatarAlt": "Avatar von Karl",
+    "avatar": "media/karl-avatar.webp",
+    "avatarAlt": "Karl als gezeichneter Avatar: braune Haare, brauner Hoodie, lächelnd",
     "intro": "Hi, ich bin Karl. Ich baue Apps, die du direkt im Browser öffnest und auf dem Handy installieren kannst.",
     "about": [
       "Ich programmiere meine Apps mit HTML, CSS und JavaScript. Sie laufen ohne Anmeldung, ohne Werbung und nach dem ersten Start auch offline.",
