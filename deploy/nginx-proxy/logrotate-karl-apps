@@ -1,0 +1,14 @@
+# Löscht die Logfiles von apps.karl-warnecke.de nach 7 Tagen (passend zur Datenschutzerklärung).
+# Ablegen unter /etc/logrotate.d/karl-apps
+/var/log/nginx/apps.karl-warnecke.de.*.log {
+    daily
+    rotate 7
+    missingok
+    notifempty
+    compress
+    delaycompress
+    sharedscripts
+    postrotate
+        [ -s /run/nginx.pid ] && kill -USR1 "$(cat /run/nginx.pid)"
+    endscript
+}

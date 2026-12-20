@@ -1,0 +1,43 @@
+{
+  "domain": "apps.karl-warnecke.de",
+  "title": "Karls Apps",
+  "description": "Apps von Karl Warnecke – zum Spielen direkt im Browser und zum Installieren auf dem Handy.",
+  "developer": {
+    "name": "Karl",
+    "avatar": "media/karl-avatar.webp",
+    "avatarAlt": "Karl als gezeichneter Avatar: braune Haare, brauner Hoodie, lächelnd",
+    "intro": "Hi, ich bin Karl. Ich baue Apps, die du direkt im Browser öffnest und auf dem Handy installieren kannst.",
+    "about": [
+      "Ich programmiere meine Apps mit HTML, CSS und JavaScript. Sie laufen ohne Anmeldung, ohne Werbung und nach dem ersten Start auch offline.",
+      "Hier findest du die Apps, die fertig genug zum Ausprobieren sind. Ideen und Fehlermeldungen nehme ich gern per E-Mail entgegen."
+    ],
+    "fullName": "Karl Warnecke"
+  },
+  "impressum": {
+    "_hinweis": "Pflichtangaben. Alles mit TODO muss vor dem Veröffentlichen ersetzt werden, sonst bricht der Build ab.",
+    "legalBasis": "Angaben gemäß § 18 Abs. 1 Medienstaatsvertrag (MStV)",
+    "name": "Thomas Warnecke",
+    "street": "Schützenbrücke 2",
+    "city": "06484 Quedlinburg",
+    "country": "Deutschland",
+    "email": "apps@karl-warnecke.de",
+    "phone": "",
+    "website": "https://apps.karl-warnecke.de",
+    "contentResponsible": "",
+    "project": [
+      "Diese Website ist ein privates, nichtkommerzielles Hobbyprojekt von Karl Warnecke. Sie dient der Präsentation und Bereitstellung selbst entwickelter Anwendungen und Spiele und verfolgt keine Gewinnerzielungsabsicht.",
+      "Als Erziehungsberechtigter und Betreiber der Website übernimmt Thomas Warnecke die Verantwortung für deren Betrieb. Die kreative und technische Entwicklung erfolgt durch Karl Warnecke."
+    ]
+  },
+  "privacy": {
+    "_hinweis": "Muss zur Server-Einrichtung passen (siehe deploy/README.md). hostingProvider leer = eigener Server ohne externen Anbieter.",
+    "hostingProvider": "",
+    "logRetentionDays": 7,
+    "ipAnonymized": true,
+    "supervisoryAuthority": "Landesbeauftragte für den Datenschutz Sachsen-Anhalt, Otto-von-Guericke-Straße 34a, 39104 Magdeburg",
+    "lastUpdated": "2026-12-20"
+  },
+  "links": {
+    "github": "https://github.com/tomi-w80"
+  }
+}

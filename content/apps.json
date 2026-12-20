@@ -1,0 +1,36 @@
+{
+  "_hinweis": "Nur Apps, die hier stehen, erscheinen auf der Homepage – in dieser Reihenfolge. Felder: siehe README.md.",
+  "apps": [
+    {
+      "id": "lebenssimulator",
+      "name": "Lebenssimulator",
+      "version": "Version 23",
+      "tagline": "Dein Leben, deine Entscheidungen.",
+      "summary": "Spiel ein ganzes Leben von der Geburt bis ins hohe Alter: Schule, Studium, Beruf, Liebe und Familie. Wer will, gründet eine Firma, geht in die Politik oder landet auf dem Thron.",
+      "features": [
+        "Schule, Abitur und Studium",
+        "Dutzende Berufe und eigene Firmen",
+        "Liebe, Hochzeit und Kinder",
+        "Börse, Immobilien und Erbe",
+        "Königshaus, Kaiserwahl und Reichstag",
+        "Weiterspielen als eigenes Kind"
+      ],
+      "platforms": ["Browser", "Android (als App installierbar)", "Offline spielbar"],
+      "url": "https://lebenssimulator.warnecke.cloud",
+      "source": "https://github.com/tomi-w80/Lebenssimulator",
+      "icon": "media/apps/lebenssimulator/icon.png",
+      "theme": { "background": "#172b2c", "accent": "#5fd3a8", "text": "#eef7f2" },
+      "screenshots": [
+        { "src": "media/apps/lebenssimulator/screen-start.jpg", "alt": "Startbildschirm: Charakter erstellen mit Name, Geschlecht und Aussehen" },
+        { "src": "media/apps/lebenssimulator/screen-leben.jpg", "alt": "Übersicht mit 16 Jahren: Kontostand, Glück, Gesundheit, Bildung und Lebenschronik" },
+        { "src": "media/apps/lebenssimulator/screen-beziehungen.jpg", "alt": "Beziehungen: Eltern und Großeltern mit Porträts und Beziehungswerten" }
+      ],
+      "promo": {
+        "title": "Was ist neu in Version 23?",
+        "text": "Reichstag und Minister, mehrere Firmen unter einer Holding und Familien, die über Generationen weiterleben.",
+        "video": "media/apps/lebenssimulator/promo.mp4",
+        "poster": "media/apps/lebenssimulator/promo-poster.jpg"
+      }
+    }
+  ]
+}
