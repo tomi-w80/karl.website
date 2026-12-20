@@ -24,6 +24,8 @@ for (const app of apps) {
   for (const key of ['id', 'name', 'tagline', 'summary', 'url', 'icon', 'theme']) {
     if (!app[key]) problems.push(`apps.json: App "${app.id || app.name || '?'}" ohne Feld "${key}"`);
   }
+  if (app.screenshotFormat && !['portrait', 'landscape'].includes(app.screenshotFormat))
+    problems.push(`apps.json: ${app.id}.screenshotFormat muss "portrait" oder "landscape" sein`);
   if (!/^[a-z0-9-]+$/.test(app.id || '')) problems.push(`apps.json: id "${app.id}" darf nur a-z, 0-9 und - enthalten`);
   if (ids.has(app.id)) problems.push(`apps.json: id "${app.id}" kommt doppelt vor`);
   ids.add(app.id);
@@ -119,9 +121,12 @@ ${body}
 // ---------- Startseite ----------
 function hero() {
   const d = site.developer;
-  const bubble = promoApp
-    ? `<a class="bubble" href="#video">Neu: ${esc(promoApp.name)} ${esc(promoApp.version || '')}</a>`
-    : '';
+  // Sprechblase: site.json → news, sonst die App mit Promovideo
+  const bubble = site.news?.text
+    ? `<a class="bubble" href="${esc(site.news.href || '#apps')}">${esc(site.news.text)}</a>`
+    : promoApp
+      ? `<a class="bubble" href="#video">Neu: ${esc(promoApp.name)} ${esc(promoApp.version || '')}</a>`
+      : '';
   const first = apps[0];
   return `<section class="hero" aria-labelledby="hallo">
   <div class="hero-text">
@@ -166,8 +171,11 @@ function videoSection() {
 }
 
 function appCard(app) {
+  // Hochformat (Handy) oder Querformat (z. B. Spiele im Landscape-Modus)
+  const landscape = app.screenshotFormat === 'landscape';
+  const [w, h] = landscape ? [844, 390] : [390, 844];
   const shots = (app.screenshots || [])
-    .map((s) => `<li><img src="/${esc(s.src)}" alt="${esc(s.alt)}" loading="lazy" width="390" height="844"></li>`)
+    .map((s) => `<li><img src="/${esc(s.src)}" alt="${esc(s.alt)}" loading="lazy" width="${w}" height="${h}"></li>`)
     .join('');
   return `<article class="app app-${esc(app.id)}" id="app-${esc(app.id)}" aria-labelledby="t-${esc(app.id)}">
   <div class="app-info">
@@ -181,7 +189,7 @@ function appCard(app) {
     <p class="app-tagline">${esc(app.tagline)}</p>
     <p>${esc(app.summary)}</p>
     ${app.features?.length ? `<ul class="app-features">${app.features.map((f) => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
-    ${app.platforms?.length ? `<p class="app-platforms">Läuft im ${esc(app.platforms.join(', '))}</p>` : ''}
+    ${app.platforms?.length ? `<ul class="app-platforms" aria-label="Plattformen">${app.platforms.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
     <div class="actions">
       <a class="btn btn-app" href="${esc(app.url)}">Im Browser öffnen</a>
       ${app.source ? `<a class="btn btn-app-ghost" href="${esc(app.source)}" rel="noopener">Quellcode</a>` : ''}
@@ -196,7 +204,7 @@ function appCard(app) {
       <p>Auf dem iPhone: in Safari auf Teilen tippen, dann <b>Zum Home-Bildschirm</b>.</p>
     </details>
   </div>
-  ${shots ? `<ul class="app-shots" aria-label="Screenshots">${shots}</ul>` : ''}
+  ${shots ? `<ul class="app-shots${landscape ? ' app-shots-landscape' : ''}" aria-label="Screenshots">${shots}</ul>` : ''}
 </article>`;
 }
 
