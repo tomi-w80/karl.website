@@ -1,0 +1,35 @@
+# Karls Apps (apps.karl-warnecke.de) auf dem eigenen Server
+#
+#   docker compose up -d
+#
+# Anleitung: deploy/README.md
+
+services:
+  website-karl:
+    image: ghcr.io/tomi-w80/website-karl:latest
+    container_name: website-karl
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    ports:
+      # Nur auf dem Server selbst erreichbar; der nginx-Proxy leitet apps.karl-warnecke.de hierher.
+      # Läuft der Proxy auf einem anderen Rechner: in der .env z. B. APP_BIND=192.168.0.13
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8089}:8080"
+    labels:
+      - com.centurylinklabs.watchtower.enable=true
+
+  # Holt neue Versionen der Homepage automatisch (alle 5 Minuten).
+  # Läuft auf dem Server schon ein Watchtower (z. B. vom Lebenssimulator), kann dieser Block weg:
+  # der vorhandene Watchtower aktualisiert alle Container mit dem Label oben.
+  watchtower:
+    image: nickfedor/watchtower:latest
+    container_name: website-karl-watchtower
+    restart: unless-stopped
+    environment:
+      WATCHTOWER_LABEL_ENABLE: "true"
+      WATCHTOWER_POLL_INTERVAL: "300"
+      WATCHTOWER_CLEANUP: "true"
+      TZ: Europe/Berlin
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock

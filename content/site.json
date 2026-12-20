@@ -1,0 +1,36 @@
+{
+  "domain": "apps.karl-warnecke.de",
+  "title": "Karls Apps",
+  "description": "Apps von Karl Warnecke – zum Spielen direkt im Browser und zum Installieren auf dem Handy.",
+  "developer": {
+    "name": "Karl",
+    "avatar": "media/karl-avatar.svg",
+    "avatarAlt": "Avatar von Karl",
+    "intro": "Hi, ich bin Karl. Ich baue Apps, die du direkt im Browser öffnest und auf dem Handy installieren kannst.",
+    "about": [
+      "Ich programmiere meine Apps mit HTML, CSS und JavaScript. Sie laufen ohne Anmeldung, ohne Werbung und nach dem ersten Start auch offline.",
+      "Hier findest du die Apps, die fertig genug zum Ausprobieren sind. Ideen und Fehlermeldungen nehme ich gern per E-Mail entgegen."
+    ]
+  },
+  "impressum": {
+    "_hinweis": "Pflichtangaben nach § 5 DDG. Alles mit TODO muss vor dem Veröffentlichen ersetzt werden, sonst bricht der Build ab. Ist Karl minderjährig, hier die Daten eines Erziehungsberechtigten als Anbieter eintragen.",
+    "name": "TODO: Vor- und Nachname",
+    "street": "TODO: Straße und Hausnummer",
+    "city": "TODO: PLZ und Ort",
+    "country": "Deutschland",
+    "email": "TODO: E-Mail-Adresse",
+    "phone": "",
+    "contentResponsible": ""
+  },
+  "privacy": {
+    "_hinweis": "Muss zur Server-Einrichtung passen (siehe deploy/README.md, Abschnitt Logfiles).",
+    "hostingProvider": "TODO: Name und Anschrift des Server-Anbieters, oder leer lassen, wenn der Server bei dir zu Hause steht",
+    "logRetentionDays": 7,
+    "ipAnonymized": true,
+    "supervisoryAuthority": "TODO: Datenschutz-Aufsichtsbehörde deines Bundeslandes, z. B. Der Landesbeauftragte für den Datenschutz Niedersachsen, Prinzenstraße 5, 30159 Hannover",
+    "lastUpdated": "2026-12-20"
+  },
+  "links": {
+    "github": "https://github.com/tomi-w80"
+  }
+}

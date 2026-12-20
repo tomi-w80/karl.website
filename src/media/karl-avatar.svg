@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Platzhalter für Karls Avatar">
+  <!-- Platzhalter: durch ein echtes Avatarbild ersetzen (content/site.json → developer.avatar) -->
+  <rect width="400" height="400" fill="#ffd03d"/>
+  <circle cx="300" cy="96" r="38" fill="#35d6a0" stroke="#1d1748" stroke-width="8"/>
+  <path d="M128 92h52v86l74-86h64l-84 94 90 122h-66l-62-88-16 18v70h-52z" fill="#1d1748"/>
+  <path d="M86 300l-30-26 30-26M318 248l30 26-30 26" fill="none" stroke="#6b3ff2" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "name": "website-karl",
+  "private": true,
+  "description": "Homepage für Karls Apps (apps.karl-warnecke.de)",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node tools/serve.mjs",
+    "test": "node tests/check.mjs"
+  }
+}
