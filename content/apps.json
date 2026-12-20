@@ -4,33 +4,97 @@
     {
       "id": "lebenssimulator",
       "name": "Lebenssimulator",
-      "version": "Version 23",
+      "version": "Version 27.4",
       "tagline": "Dein Leben, deine Entscheidungen.",
-      "summary": "Spiel ein ganzes Leben von der Geburt bis ins hohe Alter: Schule, Studium, Beruf, Liebe und Familie. Wer will, gründet eine Firma, geht in die Politik oder landet auf dem Thron.",
+      "summary": "Spiel ein ganzes Leben von der Geburt bis ins hohe Alter – in der Gegenwart oder in der Geschichte ab dem Jahr 1000. Im Abenteuermodus hast du ein Ziel: vom Bauernkind zum Reichsgrafen aufsteigen, ein Handelshaus der Hanse aufbauen oder ein verschuldetes Fürstentum retten.",
       "features": [
-        "Schule, Abitur und Studium",
-        "Dutzende Berufe und eigene Firmen",
-        "Liebe, Hochzeit und Kinder",
-        "Börse, Immobilien und Erbe",
+        "Normalmodus: dein Leben frei gestalten",
+        "Abenteuermodus mit Szenarien und Zielen",
+        "Historischer Modus ab dem Jahr 1000",
+        "Schule, Studium und Dutzende Berufe",
+        "Liebe, Familie und Stammbaum",
+        "Firmen, Börse und Erbe",
         "Königshaus, Kaiserwahl und Reichstag",
-        "Weiterspielen als eigenes Kind"
+        "Erfolge zum Sammeln"
       ],
-      "platforms": ["Browser", "Android (als App installierbar)", "Offline spielbar"],
-      "url": "https://lebenssimulator.warnecke.cloud",
+      "platforms": [
+        "Im Browser",
+        "Android-App (PWA)",
+        "Offline spielbar"
+      ],
+      "url": "https://lebenssimulator.karl-warnecke.de",
       "source": "https://github.com/tomi-w80/Lebenssimulator",
       "icon": "media/apps/lebenssimulator/icon.png",
-      "theme": { "background": "#172b2c", "accent": "#5fd3a8", "text": "#eef7f2" },
+      "theme": {
+        "background": "#172b2c",
+        "accent": "#5fd3a8",
+        "text": "#eef7f2"
+      },
       "screenshots": [
-        { "src": "media/apps/lebenssimulator/screen-start.jpg", "alt": "Startbildschirm: Charakter erstellen mit Name, Geschlecht und Aussehen" },
-        { "src": "media/apps/lebenssimulator/screen-leben.jpg", "alt": "Übersicht mit 16 Jahren: Kontostand, Glück, Gesundheit, Bildung und Lebenschronik" },
-        { "src": "media/apps/lebenssimulator/screen-beziehungen.jpg", "alt": "Beziehungen: Eltern und Großeltern mit Porträts und Beziehungswerten" }
+        {
+          "src": "media/apps/lebenssimulator/screen-start.jpg",
+          "alt": "Startbildschirm: Normalmodus oder Abenteuermodus wählen und einen Charakter erstellen"
+        },
+        {
+          "src": "media/apps/lebenssimulator/screen-leben.jpg",
+          "alt": "Übersicht mit 16 Jahren: Kontostand, Glück, Gesundheit, Bildung, Lebensrückblick und Lebenschronik"
+        },
+        {
+          "src": "media/apps/lebenssimulator/screen-abenteuer.jpg",
+          "alt": "Abenteuermodus: Szenarien wie Vom Bauernsohn zum Reichsgrafen, Ein Handelshaus der Hanse und Überlebe den Dreißigjährigen Krieg"
+        }
       ],
       "promo": {
-        "title": "Was ist neu in Version 23?",
-        "text": "Reichstag und Minister, mehrere Firmen unter einer Holding und Familien, die über Generationen weiterleben.",
+        "title": "Was ist neu in Version 27?",
+        "text": "Ein Abenteuermodus mit Szenarien von der Hanse bis zum Dreißigjährigen Krieg, ein historischer Modus ab dem Jahr 1000 mit Kaiserwahl und Reichstag, Erfolge und Porträts, die mit dir altern.",
         "video": "media/apps/lebenssimulator/promo.mp4",
         "poster": "media/apps/lebenssimulator/promo-poster.jpg"
       }
+    },
+    {
+      "id": "wichteljagd",
+      "name": "Wichteljagd",
+      "version": "Version 1.0",
+      "tagline": "Die große Schneeballjagd im Weihnachtsland.",
+      "summary": "Triff in 90 Sekunden so viele Wichtel wie möglich mit Schneebällen – aber Vorsicht: Wer das Rentier oder den Weihnachtsmann erwischt, verliert Punkte. Ein Geschicklichkeitsspiel für die ganze Familie, auf dem Handy und am PC.",
+      "features": [
+        "6 Schauplätze vom Weihnachtsmarkt bis zum Nordpol",
+        "5 Spielmodi, darunter 12 Missionen und Duell",
+        "4 Schwierigkeitsgrade",
+        "Versteckte Überraschungen in jeder Szene",
+        "Erfolge und Bestenliste",
+        "Eigene Grafik und Musik"
+      ],
+      "platforms": [
+        "Im Browser",
+        "Handy und PC",
+        "Als App installierbar",
+        "Offline spielbar"
+      ],
+      "url": "https://wichteljagd.karl-warnecke.de",
+      "source": "https://github.com/tomi-w80/karl.wichteljagd",
+      "icon": "media/apps/wichteljagd/icon.png",
+      "theme": {
+        "background": "#14204a",
+        "accent": "#ffd54a",
+        "text": "#fffdf7"
+      },
+      "screenshotFormat": "landscape",
+      "screenshots": [
+        {
+          "src": "media/apps/wichteljagd/screen-menue.jpg",
+          "alt": "Hauptmenü der Wichteljagd vor einem verschneiten Dorf bei Vollmond"
+        },
+        {
+          "src": "media/apps/wichteljagd/screen-dorf.jpg",
+          "alt": "Spielszene im Weihnachtsdorf: Wichtel, Rentier und Weihnachtsmann zwischen Häusern und Tannenbaum"
+        },
+        {
+          "src": "media/apps/wichteljagd/screen-markt.jpg",
+          "alt": "Spielszene auf dem Weihnachtsmarkt mit Ständen, Schneemann und Geschenken am Fallschirm"
+        }
+      ],
+      "privacyNote": "Bestenliste, Erfolge, Missionen und Einstellungen werden nur im Browser auf deinem Gerät gespeichert (Local Storage). Für den Offline-Modus legt die App ihre Dateien im Browser-Cache ab. Es gibt kein Konto, und nichts davon wird an den Server übertragen. Die Sicherungsdatei aus den Einstellungen entsteht nur auf deinem Gerät."
     }
   ]
 }

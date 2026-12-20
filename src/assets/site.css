@@ -405,8 +405,18 @@ p {
   transform: rotate(45deg);
 }
 .app-platforms {
-  font-size: 0.95rem;
-  opacity: 0.8;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+}
+.app-platforms li {
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--app-text) 30%, transparent);
 }
 .btn-app {
   background: var(--app-accent);
@@ -475,6 +485,36 @@ p {
 }
 .app-shots li:nth-child(3) {
   transform: rotate(6deg) translateY(1.5rem);
+}
+
+/* Querformat: Bildschirme schräg übereinander gestapelt */
+.app-shots-landscape {
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.5rem 0;
+}
+.app-shots-landscape li {
+  width: 82%;
+}
+.app-shots-landscape li + li {
+  margin-left: 0;
+  margin-top: -14%;
+}
+.app-shots-landscape img {
+  border-radius: 16px;
+}
+.app-shots-landscape li:nth-child(1) {
+  transform: rotate(-3deg);
+}
+.app-shots-landscape li:nth-child(2) {
+  align-self: flex-end;
+  transform: rotate(2deg);
+}
+.app-shots-landscape li:nth-child(3) {
+  position: relative;
+  z-index: 2;
+  margin-left: 6%;
+  transform: rotate(-1deg);
 }
 
 .next-app {
