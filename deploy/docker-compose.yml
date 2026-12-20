@@ -5,9 +5,9 @@
 # Anleitung: deploy/README.md
 
 services:
-  website-karl:
-    image: ghcr.io/tomi-w80/website-karl:latest
-    container_name: website-karl
+  karl.website:
+    image: ghcr.io/tomi-w80/karl.website:latest
+    container_name: karl.website
     restart: unless-stopped
     read_only: true
     tmpfs:
@@ -24,7 +24,7 @@ services:
   # der vorhandene Watchtower aktualisiert alle Container mit dem Label oben.
   watchtower:
     image: nickfedor/watchtower:latest
-    container_name: website-karl-watchtower
+    container_name: karl.website-watchtower
     restart: unless-stopped
     environment:
       WATCHTOWER_LABEL_ENABLE: "true"

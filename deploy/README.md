@@ -3,11 +3,11 @@
 Ziel: Die Homepage läuft unter **https://apps.karl-warnecke.de** hinter dem nginx-Proxy und aktualisiert sich selbst.
 
 ```
-Änderung auf main ──► GitHub Actions: prüfen + Image bauen ──► ghcr.io/tomi-w80/website-karl:latest
+Änderung auf main ──► GitHub Actions: prüfen + Image bauen ──► ghcr.io/tomi-w80/karl.website:latest
                                                                   │
 Server: Watchtower prüft alle 5 Minuten ◄─────────────────────────┘
         └─► startet den Container mit dem neuen Image neu
-Internet ──► nginx-Proxy (HTTPS, Log mit gekürzter IP) ──► 127.0.0.1:8089 ──► Container website-karl
+Internet ──► nginx-Proxy (HTTPS, Log mit gekürzter IP) ──► 127.0.0.1:8089 ──► Container karl.website
 ```
 
 ## Einmalige Einrichtung
@@ -17,14 +17,14 @@ Beim Domain-Anbieter von karl-warnecke.de einen **A-Record** (und ggf. AAAA) anl
 `apps.karl-warnecke.de` → IP-Adresse des Servers.
 
 ### 2. Image öffentlich machen
-Nach dem ersten erfolgreichen GitHub-Actions-Lauf auf GitHub unter *Packages → website-karl →
+Nach dem ersten erfolgreichen GitHub-Actions-Lauf auf GitHub unter *Packages → karl.website →
 Package settings* die Sichtbarkeit auf **Public** stellen. (Sonst braucht der Server `docker login ghcr.io`.)
 
 ### 3. Container starten
 
 ```sh
-mkdir -p /root/docker/website-karl && cd /root/docker/website-karl
-curl -fsSL -o docker-compose.yml https://raw.githubusercontent.com/tomi-w80/website-karl/main/deploy/docker-compose.yml
+mkdir -p /root/docker/karl.website && cd /root/docker/karl.website
+curl -fsSL -o docker-compose.yml https://raw.githubusercontent.com/tomi-w80/karl.website/main/deploy/docker-compose.yml
 docker compose up -d
 curl -s http://127.0.0.1:8089/healthz   # ok
 ```
@@ -73,4 +73,4 @@ privacy` anpassen:
 ## Updates
 
 Nichts zu tun: Änderung auf `main` → GitHub Actions baut das Image → Watchtower holt es innerhalb von 5 Minuten.
-Sofort: `cd /root/docker/website-karl && docker compose pull && docker compose up -d`.
+Sofort: `cd /root/docker/karl.website && docker compose pull && docker compose up -d`.

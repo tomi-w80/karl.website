@@ -11,7 +11,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE: ghcr.io/tomi-w80/website-karl
+  IMAGE: ghcr.io/tomi-w80/karl.website
 
 jobs:
   test:
