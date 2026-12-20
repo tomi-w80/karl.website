@@ -25,11 +25,11 @@ npm start        # baut und startet die Vorschau auf http://localhost:8080
 npm test         # prüft alle Seiten
 ```
 
-## Vor dem ersten Veröffentlichen
+## Impressum und Datenschutz
 
-In `content/site.json` alle Werte ersetzen, die mit `TODO` beginnen (Impressum, Server-Anbieter,
-Datenschutz-Aufsichtsbehörde). Solange dort noch `TODO` steht, bricht der Docker-Build absichtlich ab –
-so geht keine Seite ohne gültiges Impressum online.
+Impressum und Datenschutz stehen in `content/site.json` (`impressum`, `privacy`). Steht dort ein Wert,
+der mit `TODO` beginnt, bricht der Docker-Build absichtlich ab – so geht keine Seite ohne gültiges
+Impressum online. Ändert sich etwas am Server (z. B. ein gemieteter Server statt eigenem), dort anpassen.
 
 ## Eine App hinzufügen
 

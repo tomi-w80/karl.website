@@ -104,7 +104,7 @@ function layout({ title, description, body, page }) {
 ${body}
 </main>
 <footer class="foot">
-  <p>© ${YEAR} ${esc(filled(imp.name) ? imp.name : 'Karl Warnecke')}</p>
+  <p>© ${YEAR} ${esc(site.developer.fullName || site.developer.name)}</p>
   <nav aria-label="Rechtliches">
     <a href="/impressum">Impressum</a>
     <a href="/datenschutz">Datenschutz</a>
@@ -232,19 +232,22 @@ const impressum = layout({
   description: `Impressum von ${site.domain}`,
   body: `<article class="legal">
 <h1>Impressum</h1>
-<h2>Angaben gemäß § 5 DDG</h2>
+<h2>${esc(imp.legalBasis || 'Angaben gemäß § 5 DDG')}</h2>
 <p>${todo(imp.name)}<br>${todo(imp.street)}<br>${todo(imp.city)}${imp.country ? `<br>${esc(imp.country)}` : ''}</p>
 <h2>Kontakt</h2>
-<p>E-Mail: ${email ? `<a href="mailto:${esc(email)}">${esc(email)}</a>` : todo('')}${filled(imp.phone) ? `<br>Telefon: ${esc(imp.phone)}` : ''}</p>
+<p>E-Mail: ${email ? `<a href="mailto:${esc(email)}">${esc(email)}</a>` : todo('')}${filled(imp.phone) ? `<br>Telefon: ${esc(imp.phone)}` : ''}${
+  filled(imp.website) ? `<br>Website: <a href="${esc(imp.website)}">${esc(imp.website)}</a>` : ''
+}</p>
+${imp.project?.length ? `<h2>Über dieses Projekt</h2>\n${imp.project.map((p) => `<p>${esc(p)}</p>`).join('\n')}` : ''}
 ${
   filled(imp.contentResponsible)
     ? `<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2><p>${esc(imp.contentResponsible)}</p>`
     : ''
 }
 <h2>Haftung für Links</h2>
-<p>Diese Website enthält Links zu externen Websites, auf deren Inhalte ich keinen Einfluss habe. Für diese Inhalte ist der jeweilige Anbieter verantwortlich. Werden mir Rechtsverletzungen bekannt, entferne ich solche Links umgehend.</p>
+<p>Diese Website enthält Links zu externen Websites, auf deren Inhalte wir keinen Einfluss haben. Für diese Inhalte ist der jeweilige Anbieter verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir solche Links umgehend.</p>
 <h2>Urheberrecht</h2>
-<p>Texte, Bilder, Videos und Apps auf dieser Website habe ich selbst erstellt, soweit nicht anders angegeben. Der Quellcode der Apps steht auf GitHub unter der dort genannten Lizenz.</p>
+<p>Texte, Bilder, Videos und Apps auf dieser Website hat ${esc(site.developer.fullName || site.developer.name)} erstellt, soweit nicht anders angegeben. Der Quellcode der Apps steht auf GitHub unter der dort genannten Lizenz.</p>
 </article>`,
 });
 
@@ -257,7 +260,7 @@ const datenschutz = layout({
   description: `Datenschutzerklärung von ${site.domain}`,
   body: `<article class="legal">
 <h1>Datenschutz</h1>
-<p class="legal-lead">Kurz gesagt: Diese Website setzt keine Cookies, nutzt keine Analyse- oder Werbedienste und lädt nichts von fremden Servern. Schriften, Bilder und Videos liegen auf meinem eigenen Server.</p>
+<p class="legal-lead">Kurz gesagt: Diese Website setzt keine Cookies, nutzt keine Analyse- oder Werbedienste und lädt nichts von fremden Servern. Schriften, Bilder und Videos liegen auf unserem eigenen Server.</p>
 
 <h2>Verantwortlich</h2>
 <p>${todo(imp.name)}<br>${todo(imp.street)}<br>${todo(imp.city)}<br>E-Mail: ${email ? `<a href="mailto:${esc(email)}">${esc(email)}</a>` : todo('')}</p>
@@ -266,20 +269,20 @@ const datenschutz = layout({
 <p>${
     filled(pv.hostingProvider)
       ? `Die Website läuft auf einem Server bei ${esc(pv.hostingProvider)}. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO.`
-      : 'Die Website läuft auf einem eigenen Server, den ich selbst betreibe.'
+      : 'Die Website läuft auf einem eigenen Server, den wir selbst betreiben.'
   } Die Verbindung ist per HTTPS verschlüsselt.</p>
 <p>Bei jedem Aufruf speichert der Webserver automatisch:</p>
 <ul>
-  <li>deine IP-Adresse${pv.ipAnonymized ? ' – nur gekürzt (bei IPv4 ohne das letzte Zahlenpaar, bei IPv6 nur die ersten 48 Bit), sodass sie dir nicht mehr zugeordnet werden kann' : ''},</li>
+  <li>deine IP-Adresse${pv.ipAnonymized ? ' – nur gekürzt (bei IPv4 ohne den letzten Zahlenblock, bei IPv6 nur die ersten 48 Bit), sodass sie dir nicht mehr zugeordnet werden kann' : ''},</li>
   <li>Datum und Uhrzeit des Aufrufs,</li>
   <li>die aufgerufene Seite und ob sie geladen werden konnte (Statuscode, übertragene Datenmenge),</li>
   <li>die Seite, von der du gekommen bist (Referrer),</li>
   <li>Browser und Betriebssystem (User-Agent).</li>
 </ul>
-<p>Das ist nötig, um die Seite auszuliefern, Fehler zu finden und Angriffe abzuwehren. Rechtsgrundlage ist mein berechtigtes Interesse an einem sicheren und funktionierenden Angebot (Art. 6 Abs. 1 lit. f DSGVO). Die Logfiles werden nach ${days} Tagen automatisch gelöscht und nicht an andere weitergegeben.</p>
+<p>Das ist nötig, um die Seite auszuliefern, Fehler zu finden und Angriffe abzuwehren. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und funktionierenden Angebot (Art. 6 Abs. 1 lit. f DSGVO). Die Logfiles werden nach ${days} Tagen automatisch gelöscht und nicht an andere weitergegeben.</p>
 
-<h2>Meine Apps</h2>
-<p>Die hier vorgestellten Apps betreibe ich ebenfalls selbst; für sie gilt diese Datenschutzerklärung entsprechend, auch für die Logfiles.</p>
+<h2>Die Apps</h2>
+<p>Die hier vorgestellten Apps betreiben wir ebenfalls selbst; für sie gilt diese Datenschutzerklärung entsprechend, auch für die Logfiles.</p>
 <ul>
 ${apps
   .map(
@@ -293,15 +296,15 @@ ${apps
 </ul>
 
 <h2>E-Mail</h2>
-<p>Wenn du mir eine E-Mail schreibst, verwende ich deine Adresse und deine Nachricht nur, um dir zu antworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Die E-Mail lösche ich, wenn die Sache erledigt ist und keine Aufbewahrungspflicht besteht.</p>
+<p>Wenn du uns eine E-Mail schreibst, verwenden wir deine Adresse und deine Nachricht nur, um dir zu antworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Die E-Mail löschen wir, wenn die Sache erledigt ist und keine Aufbewahrungspflicht besteht.</p>
 
 <h2>Links zu anderen Seiten</h2>
 <p>Links zu GitHub oder anderen Websites sind normale Links. Erst wenn du einen anklickst, verbindet sich dein Browser mit dem anderen Anbieter; dann gilt dessen Datenschutzerklärung. GitHub ist ein Dienst der GitHub Inc. in den USA.</p>
 
 <h2>Deine Rechte</h2>
-<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen die Verarbeitung (Art. 21). Schreib mir dafür einfach eine E-Mail.</p>
+<p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen die Verarbeitung (Art. 21). Schreib uns dafür einfach eine E-Mail an ${email ? `<a href="mailto:${esc(email)}">${esc(email)}</a>` : "die oben genannte Adresse"}.</p>
 <p>Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO)${
-    filled(pv.supervisoryAuthority) ? `, zum Beispiel bei: ${esc(pv.supervisoryAuthority)}` : ''
+    filled(pv.supervisoryAuthority) ? `, zuständig ist: ${esc(pv.supervisoryAuthority)}` : ''
   }.</p>
 
 <p class="legal-date">Stand: ${esc(new Date(pv.lastUpdated).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' }))}</p>
