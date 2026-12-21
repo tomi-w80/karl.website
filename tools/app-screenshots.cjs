@@ -1,7 +1,7 @@
 // Macht Handy-Screenshots vom Lebenssimulator für die App-Karte auf der Homepage.
 //
 //   node tools/app-screenshots.cjs [URL] [Zielordner]
-//   node tools/app-screenshots.cjs https://lebenssimulator.warnecke.cloud src/media/apps/lebenssimulator
+//   node tools/app-screenshots.cjs https://lebenssimulator.karl-warnecke.de src/media/apps/lebenssimulator
 //
 // Braucht Playwright mit Chromium (npm i -D playwright && npx playwright install chromium).
 const path = require('path');

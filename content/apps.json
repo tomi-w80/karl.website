@@ -4,17 +4,17 @@
     {
       "id": "lebenssimulator",
       "name": "Lebenssimulator",
-      "version": "Version 27.4",
+      "version": "Version 28.2",
       "tagline": "Dein Leben, deine Entscheidungen.",
-      "summary": "Spiel ein ganzes Leben von der Geburt bis ins hohe Alter – in der Gegenwart oder in der Geschichte ab dem Jahr 1000. Im Abenteuermodus hast du ein Ziel: vom Bauernkind zum Reichsgrafen aufsteigen, ein Handelshaus der Hanse aufbauen oder ein verschuldetes Fürstentum retten.",
+      "summary": "Spiel ein ganzes Leben von der Geburt bis ins hohe Alter – in der Gegenwart oder in der Geschichte ab dem Jahr 1000. Im Abenteuermodus hast du ein Ziel: vom Knappen zum Ritter werden, als Erfinder eine Fabrik aufbauen, nach Amerika auswandern oder ein Handelshaus der Hanse gründen.",
       "features": [
         "Normalmodus: dein Leben frei gestalten",
-        "Abenteuermodus mit Szenarien und Zielen",
+        "Abenteuermodus mit acht Szenarien",
         "Historischer Modus ab dem Jahr 1000",
         "Schule, Studium und Dutzende Berufe",
-        "Liebe, Familie und Stammbaum",
-        "Firmen, Börse und Erbe",
-        "Königshaus, Kaiserwahl und Reichstag",
+        "Liebe, Familie, Erziehung und Stammbaum",
+        "Firmen, Börse, Testament und Erbe",
+        "Königshaus, Kaiserwahl und eigenes Reich",
         "Erfolge zum Sammeln"
       ],
       "platforms": [
@@ -41,12 +41,12 @@
         },
         {
           "src": "media/apps/lebenssimulator/screen-abenteuer.jpg",
-          "alt": "Abenteuermodus: Szenarien wie Vom Bauernsohn zum Reichsgrafen, Ein Handelshaus der Hanse und Überlebe den Dreißigjährigen Krieg"
+          "alt": "Abenteuermodus: neue Szenarien wie Vom Knappen zum Ritter, Der Erfinder und Auswanderung nach Amerika"
         }
       ],
       "promo": {
-        "title": "Was ist neu in Version 27?",
-        "text": "Ein Abenteuermodus mit Szenarien von der Hanse bis zum Dreißigjährigen Krieg, ein historischer Modus ab dem Jahr 1000 mit Kaiserwahl und Reichstag, Erfolge und Porträts, die mit dir altern.",
+        "title": "Was ist neu in Version 28?",
+        "text": "Drei neue Abenteuer als Ritter, Erfinder und Auswanderer. Dazu ein längeres Leben mit Leibarzt und Kur, Testament und Erziehung der Kinder, Feste und Krisen, Brautwerbung, eine eigene Residenzstadt und Länder, die du durch Heirat zu einem Reich mit eigenem Namen vereinst.",
         "video": "media/apps/lebenssimulator/promo.mp4",
         "poster": "media/apps/lebenssimulator/promo-poster.jpg"
       }
