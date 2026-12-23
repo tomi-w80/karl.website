@@ -1,6 +1,6 @@
-# Löscht die Logfiles von apps.karl-warnecke.de nach 7 Tagen (passend zur Datenschutzerklärung).
+# Löscht die Logfiles von apps.karl-warnecke.de und quizarena.karl-warnecke.de nach 7 Tagen (passend zur Datenschutzerklärung).
 # Ablegen unter /etc/logrotate.d/karl-apps
-/var/log/nginx/apps.karl-warnecke.de.*.log {
+/var/log/nginx/apps.karl-warnecke.de.*.log /var/log/nginx/quizarena.karl-warnecke.de.*.log {
     daily
     rotate 7
     missingok

@@ -199,7 +199,7 @@ function appCard(app) {
       <ol>
         <li>Öffne <a href="${esc(app.url)}">${esc(host(app.url))}</a> in Chrome.</li>
         <li>Tippe oben rechts auf ⋮ und dann auf <b>App installieren</b>.</li>
-        <li>Die App liegt jetzt auf deinem Startbildschirm und läuft auch ohne Internet.</li>
+        <li>Die App liegt jetzt auf deinem Startbildschirm${app.offline === false ? '. Zum Spielen brauchst du Internet.' : ' und läuft auch ohne Internet.'}</li>
       </ol>
       <p>Auf dem iPhone: in Safari auf Teilen tippen, dann <b>Zum Home-Bildschirm</b>.</p>
     </details>
