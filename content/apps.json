@@ -95,6 +95,51 @@
         }
       ],
       "privacyNote": "Bestenliste, Erfolge, Missionen und Einstellungen werden nur im Browser auf deinem Gerät gespeichert (Local Storage). Für den Offline-Modus legt die App ihre Dateien im Browser-Cache ab. Es gibt kein Konto, und nichts davon wird an den Server übertragen. Die Sicherungsdatei aus den Einstellungen entsteht nur auf deinem Gerät."
+    },
+    {
+      "id": "quizarena",
+      "name": "QuizArena",
+      "version": "Version 1.0",
+      "tagline": "Spielen. Wissen. Gewinnen.",
+      "summary": "Das Online-Quiz für Familie, Freunde und Schule: Einer erstellt einen Raum, alle anderen geben auf dem Handy den Code ein und spielen sofort mit, egal an welchem Ort. Nimm ein fertiges Quiz oder baue dein eigenes.",
+      "features": [
+        "Gemeinsam online spielen mit Code, Link oder QR-Code",
+        "Über 500 fertige Fragen in 10 Kategorien",
+        "Quiz-Editor mit 16 Fragetypen",
+        "14 Spielmodi, darunter Team, Turnier und Weihnachten",
+        "Allein üben im Einzelspieler",
+        "Mitspielen ohne Anmeldung"
+      ],
+      "platforms": [
+        "Im Browser",
+        "Handy, Tablet, PC und Fernseher",
+        "Als App installierbar",
+        "Spielen mit Internet"
+      ],
+      "offline": false,
+      "url": "https://quizarena.karl-warnecke.de",
+      "source": "https://github.com/tomi-w80/karl.quizarena",
+      "icon": "media/apps/quizarena/icon.png",
+      "theme": {
+        "background": "#2c1d57",
+        "accent": "#f2b51d",
+        "text": "#ffffff"
+      },
+      "screenshots": [
+        {
+          "src": "media/apps/quizarena/screen-start.jpg",
+          "alt": "Startseite von QuizArena mit den großen Knöpfen Raum erstellen und Raum beitreten"
+        },
+        {
+          "src": "media/apps/quizarena/screen-frage.jpg",
+          "alt": "Frage im Weihnachtsmodus: In welchem Land entstand das Lied Stille Nacht, heilige Nacht? Vier farbige Antworten mit Symbolen"
+        },
+        {
+          "src": "media/apps/quizarena/screen-siegerehrung.jpg",
+          "alt": "Siegerehrung im Weihnachtsmodus: Podest mit den ersten drei Plätzen, Konfetti und Lichterkette"
+        }
+      ],
+      "privacyNote": "QuizArena ist ein Online-Spiel und speichert deshalb Daten auf unserem Server. Beim Mitspielen sind das der eingegebene Name (ein Spitzname genügt), der Avatar und deine Antworten; die Ergebnisse bleiben höchstens 12 Monate im Spielverlauf des Gastgebers. Wer ohne Konto Quizze erstellt oder Räume öffnet, bekommt ein technisch notwendiges Cookie und ein anonymes Gastprofil, das nach 180 Tagen ohne Nutzung gelöscht wird. Ein Konto ist freiwillig und besteht aus Benutzername und verschlüsselt gespeichertem Passwort, ohne E-Mail-Adresse; du kannst es in der App samt Inhalten löschen. Zum Schutz vor Missbrauch wird ein gekürzter Fingerabdruck der IP-Adresse höchstens eine Stunde gespeichert. Name, Avatar und Toneinstellungen liegen außerdem im Browser auf deinem Gerät, ebenso die Programmdateien. Mehr steht in QuizArena unter „Datenschutz und Impressum“."
     }
   ]
 }

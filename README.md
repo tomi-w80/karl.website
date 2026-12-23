@@ -45,6 +45,7 @@ Eintrag in `content/apps.json` ergänzen, Bilder nach `src/media/apps/<id>/` leg
   "features": ["…", "…"],             // optional
   "platforms": ["Browser"],           // optional
   "url": "https://…",                 // wo die App läuft
+  "offline": false,                   // optional: nur setzen, wenn die App immer Internet braucht
   "source": "https://github.com/…",   // optional
   "icon": "media/apps/meine-app/icon.png",
   "theme": { "background": "#123456", "accent": "#abcdef", "text": "#ffffff" },
