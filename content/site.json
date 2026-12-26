@@ -1,7 +1,7 @@
 {
   "domain": "apps.karl-warnecke.de",
   "title": "Karls Apps",
-  "description": "Apps von Karl Warnecke – zum Spielen direkt im Browser und zum Installieren auf dem Handy.",
+  "description": "Apps von Karl Warnecke – zum Spielen und Musikmachen direkt im Browser und zum Installieren auf dem Handy.",
   "developer": {
     "name": "Karl",
     "avatar": "media/karl-avatar.webp",
@@ -35,13 +35,13 @@
     "logRetentionDays": 7,
     "ipAnonymized": true,
     "supervisoryAuthority": "Landesbeauftragte für den Datenschutz Sachsen-Anhalt, Otto-von-Guericke-Straße 34a, 39104 Magdeburg",
-    "lastUpdated": "2026-12-23"
+    "lastUpdated": "2026-12-26"
   },
   "links": {
     "github": "https://github.com/tomi-w80"
   },
   "news": {
-    "text": "Neu: QuizArena 5.2",
-    "href": "#app-quizarena"
+    "text": "Neu: Karls Notenatelier",
+    "href": "#app-notenatelier"
   }
 }

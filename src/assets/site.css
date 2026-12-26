@@ -263,6 +263,9 @@ p {
 }
 
 /* ---------- Video ---------- */
+.promo + .promo {
+  margin-top: 1.5rem;
+}
 .promo {
   width: var(--page);
   margin: 0 auto;
@@ -435,13 +438,14 @@ p {
 .install {
   margin-top: 1.5rem;
   border-top: 1px solid color-mix(in srgb, var(--app-text) 20%, transparent);
-  padding-top: 1rem;
+  padding-top: 0.45rem;
   font-size: 1rem;
 }
 .install summary {
   cursor: pointer;
   font-weight: 700;
   width: fit-content;
+  padding: 0.55rem 0;
 }
 .install ol {
   padding-left: 1.3rem;
@@ -621,6 +625,10 @@ p {
   display: flex;
   gap: 1.5rem;
 }
+.foot nav a {
+  display: inline-block;
+  padding: 0.5rem 0;
+}
 
 /* ---------- Schmale Bildschirme ---------- */
 @media (max-width: 860px) {
@@ -689,5 +697,18 @@ p {
   }
   .btn {
     transition: none;
+  }
+}
+@media (max-width: 360px) {
+  .app-title {
+    gap: 0.75rem;
+  }
+  .app-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+  }
+  .app h3 {
+    font-size: 1.6rem;
   }
 }
