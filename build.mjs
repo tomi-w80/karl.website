@@ -4,6 +4,7 @@
 //   node build.mjs --strict   # bauen, bei offenen TODOs oder fehlenden Dateien abbrechen (Docker/CI)
 import fs from 'node:fs';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const SRC = path.join(ROOT, 'src');
@@ -344,6 +345,14 @@ const appsCss = apps
 // ---------- Schreiben ----------
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync(SRC, OUT, { recursive: true });
+// Notenatelier: Prüfsumme über alle Programmdateien, damit Browser nach einem Update die neue Fassung laden
+{
+  const dir = path.join(OUT, 'notenatelier'), sum = createHash('sha256');
+  const files = fs.readdirSync(dir, { recursive: true }).map(String).filter((f) => !f.includes('klang') && fs.statSync(path.join(dir, f)).isFile()).sort();
+  for (const f of files) sum.update(f).update(fs.readFileSync(path.join(dir, f)));
+  const sw = path.join(dir, 'sw.js');
+  fs.writeFileSync(sw, fs.readFileSync(sw, 'utf8').replace('notenatelier-DEV', `notenatelier-${sum.digest('hex').slice(0, 10)}`));
+}
 const write = (file, content) => fs.writeFileSync(path.join(OUT, file), content);
 write('index.html', home);
 write('impressum.html', impressum);

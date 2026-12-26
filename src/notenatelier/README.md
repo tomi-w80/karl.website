@@ -14,7 +14,7 @@ Reine ES-Module ohne Pakete und ohne Bauschritt. `npm start` im Hauptordner star
 | `js/recognize.js` | teilt Striche in Zeichen auf, findet Notenkopf, Hals, Balken und Akkorde |
 | `js/audio.js` | Instrumente aus `klang/`, Mischer, WAV-Export |
 | `js/store.js` | Lieder und Sicherungskopien in IndexedDB, letzter Stand sofort in Local Storage |
-| `sw.js` | Offline-Betrieb. Bei Änderungen `CACHE` hochzählen, neue Dateien eintragen |
+| `sw.js` | Offline-Betrieb. Neue Dateien eintragen; die Version setzt `build.mjs` |
 
 Die Lieder liegen nur im Browser und hängen an der Adresse der Seite. Zieht die App einmal um,
 müssen alle vorher „Alle Lieder sichern“ benutzen und die Datei an der neuen Adresse öffnen.

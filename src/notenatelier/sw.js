@@ -1,6 +1,8 @@
-// Offline-Betrieb. Programmdateien: zuerst aus dem Netz, ohne Netz aus dem Speicher.
-// Klänge und Schriften ändern sich nicht und kommen immer zuerst aus dem Speicher.
-const CACHE = 'notenatelier-1';
+// Offline-Betrieb. Alles kommt zuerst aus dem Speicher, damit die App auch bei schlechtem Netz sofort startet.
+// Beim Bauen setzt build.mjs für DEV eine Prüfsumme ein: Ändert sich eine Datei, lädt der Browser die neue Fassung
+// im Hintergrund, und sie gilt ab dem nächsten Öffnen. Klänge und Schriften liegen getrennt und bleiben erhalten.
+const CACHE = 'notenatelier-DEV';
+const STILL = 'notenatelier-klang-1';
 const CORE = ['./', 'app.css', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-180.png',
   'fonts/hanken.woff2', 'fonts/oldstandard-bold.woff2', 'fonts/oldstandard.woff2', 'js/app.js', 'js/audio.js', 'js/demo.js', 'js/glyphs.js', 'js/ink.js', 'js/keys.js', 'js/layout.js', 'js/midi.js', 'js/model.js', 'js/net.js', 'js/pdf.js', 'js/recognize.js', 'js/store.js', 'js/svg.js', 'js/ui.js'];
 const SOUNDS = {
@@ -25,23 +27,28 @@ self.addEventListener('install', (e) => {
 });
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k.startsWith('notenatelier-') && k !== CACHE) await caches.delete(k);
+    for (const k of await caches.keys()) if (k.startsWith('notenatelier-') && k !== CACHE && k !== STILL) await caches.delete(k);
     await self.clients.claim();
-    // Alle Klänge im Hintergrund laden, damit auch neue Instrumente offline spielen
-    const c = await caches.open(CACHE);
-    for (const u of SOUND_FILES) if (!(await c.match(u))) await c.add(u).catch(() => {});
   })());
+  // Alle Klänge im Hintergrund laden, damit auch neue Instrumente offline spielen. Nicht darauf warten.
+  loadSounds();
 });
+let loading = null;
+const loadSounds = () => (loading ??= (async () => {
+  const c = await caches.open(STILL);
+  for (const u of SOUND_FILES) if (!(await c.match(u))) await c.add(u).catch(() => {});
+  loading = null;
+})());
+self.addEventListener('message', (e) => { if (e.data === 'klang') e.waitUntil(loadSounds()); });
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin || !url.pathname.startsWith(new URL('./', location).pathname)) return;
   e.respondWith((async () => {
-    const c = await caches.open(CACHE), still = /\/(klang|fonts)\//.test(url.pathname);
-    const old = await c.match(e.request, { ignoreSearch: true });
-    if (old && still) return old;
-    const net = fetch(e.request).then((r) => { if (r.ok && r.status === 200) c.put(e.request, r.clone()); return r; });
-    if (!old) return net;
-    // Hängt das Netz, nach drei Sekunden mit der gespeicherten Fassung starten
-    return Promise.race([net.catch(() => old), new Promise((r) => { setTimeout(() => r(old), 3000); })]);
+    const get = async (k) => (await caches.open(k)).match(e.request, { ignoreSearch: true });
+    const old = (await get(CACHE)) || (await get(STILL));
+    if (old) return old;
+    const r = await fetch(e.request);
+    if (r.status === 200 && url.pathname.includes('/klang/')) (await caches.open(STILL)).put(e.request, r.clone());
+    return r;
   })());
 });

@@ -463,8 +463,19 @@ function drawInk() {
 }
 el.scroll.addEventListener('scroll', () => { if (tool.mode === 'draw') drawInk(); }, { passive: true });
 
+// Die Erkennung (160 KB) kommt nach. Wer schneller zeichnet, dessen Striche bleiben stehen, bis sie da ist.
+let netLoad = null;
+const needNet = () => (netLoad ??= import('./net.js').then((n) => loadNet(n.default)).catch((e) => { netLoad = null; throw e; }));
 function readInk() {
   if (!strokes.length || live.size && [...live.values()].some((v) => v.pts)) return;
+  if (!hasNet()) {
+    needNet().then(() => { clearTimeout(inkTimer); inkTimer = setTimeout(readInk, 50); }).catch(() => {
+      toast('Die Handschrifterkennung konnte nicht geladen werden. Prüfe deine Internetverbindung, dann geht es weiter.', true);
+      clearTimeout(inkTimer);
+      inkTimer = setTimeout(readInk, 4000);
+    });
+    return;
+  }
   const raw = strokes;
   strokes = [];
   const T = el.scroll.scrollTop, box = raw.flat(), cx = (Math.min(...box.map((p) => p[0])) + Math.max(...box.map((p) => p[0]))) / 2, cy = (Math.min(...box.map((p) => p[1])) + Math.max(...box.map((p) => p[1]))) / 2 - T;
@@ -607,10 +618,11 @@ function setMode(m) {
   shutOverlay();
   if (tool.mode === m) return;
   if (strokes.length) readInk();
+  strokes = [];
   const top = centerBar();
   tool.mode = m;
   pending = null;
-  if (m === 'draw' && !hasNet()) import('./net.js').then((n) => loadNet(n.default));
+  if (m === 'draw' && !hasNet()) needNet().catch(() => {});
   sel = null;
   render();
   if (top != null) toBar(top);
@@ -1156,7 +1168,8 @@ async function start() {
   if (!s) { s = demoSong(); isNew = true; }
   await openSong(s, { fresh: isNew });
   if (store.pref('keys') && !small()) { keys.show(true); buttons(); }
-  if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost') navigator.serviceWorker?.register('sw.js').catch((e) => console.warn(e));
+  setTimeout(() => needNet().catch(() => {}), 1200);
+  if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost') navigator.serviceWorker?.register('sw.js').then(() => navigator.serviceWorker.ready).then((r) => r.active?.postMessage('klang')).catch((e) => console.warn(e));
 }
 start().catch((e) => { console.error(e); toast('Beim Start ist etwas schiefgegangen. Lade die Seite neu.', true, 10000); });
 Object.assign(window, { atelier: { get song() { return song; }, get layout() { return L; }, get scale() { return scale; }, player, store, tool, songWav, songPdf, songMidi } });
