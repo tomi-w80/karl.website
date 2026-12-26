@@ -99,17 +99,17 @@
     {
       "id": "quizarena",
       "name": "QuizArena",
-      "version": "Version 4.0",
+      "version": "Version 5.2",
       "tagline": "Spielen. Wissen. Gewinnen.",
-      "summary": "Das Online-Quiz für Familie, Freunde und Schule: Einer erstellt einen Raum, alle anderen scannen den QR-Code oder geben den Code ein und spielen sofort mit, egal an welchem Ort. Neu in Version 4.0 sind Tierrennen, Geräusche raten und „Wer bin ich?“ mit euren eigenen Fotos.",
+      "summary": "Das Online-Quiz für Familie, Freunde und Schule: Einer erstellt einen Raum, alle anderen scannen den QR-Code oder geben den Code ein und spielen sofort mit, egal an welchem Ort. Baue dein eigenes Quiz Frage für Frage und spiel es immer wieder. Ganz neu sind auch die Landkarten-Jagd und „Melodien raten“ mit 92 Liedern.",
       "features": [
         "Beitreten per QR-Code, Link oder Zahlencode",
-        "Der Gastgeber rät auf Wunsch selbst mit",
+        "Eigenes Quiz bauen: Quizfragen, Schätzfragen, Tippfragen, Lieder und mehr",
+        "Über 11.000 fertige Fragen in 9 Kategorien",
+        "Landkarten-Jagd mit Flaggen, Umrissen, Flüssen und allen deutschen Landkreisen",
+        "Melodien raten: Kinderlieder, Klassik, Weihnachtslieder und Hymnen",
         "Eigenes Profil: 32 Köpfe, vom Huhn bis zum Panda, und 13 Hüte",
-        "Diagramm nach jeder Auswahlfrage, und wer schneller ist, bekommt mehr Punkte",
-        "Über 600 fertige Fragen in 10 Kategorien",
-        "Quiz-Editor mit 30 Fragetypen, darunter viele Puzzles",
-        "17 Spielmodi, darunter Tierrennen, Team und Turnier",
+        "19 Spielmodi, darunter Tierrennen, Team und Turnier",
         "Mitspielen ohne Anmeldung, auch allein im Einzelspieler"
       ],
       "platforms": [
@@ -129,19 +129,19 @@
       },
       "screenshots": [
         {
-          "src": "media/apps/quizarena/screen-v4-start.jpg",
-          "alt": "Startseite von QuizArena mit den großen Knöpfen Raum erstellen, Beitreten und QR-Code scannen"
+          "src": "media/apps/quizarena/screen-v5-eigenes-quiz.jpg",
+          "alt": "Eigenes Quiz bauen: Auswahl der Frageart, darunter der Knopf Quiz speichern"
         },
         {
-          "src": "media/apps/quizarena/screen-v4-diagramm.jpg",
-          "alt": "Auflösung einer Frage: Diagramm mit der Anzahl je Antwort, darunter die Punkte der Mitspieler"
+          "src": "media/apps/quizarena/screen-v5-landkarte.jpg",
+          "alt": "Landkarten-Jagd: Zur italienischen Flagge ist Italien auf der Europakarte markiert, dazu die Tipps der Mitspieler"
         },
         {
-          "src": "media/apps/quizarena/screen-v4-tierrennen.jpg",
-          "alt": "Zieleinlauf im Tierrennen: Tiere mit Hüten auf sechs Bahnen"
+          "src": "media/apps/quizarena/screen-v5-melodie.jpg",
+          "alt": "Melodien raten: eine Schallplatte und vier Liedtitel zur Auswahl"
         }
       ],
-      "privacyNote": "QuizArena ist ein Online-Spiel und speichert deshalb Daten auf unserem Server. Beim Mitspielen sind das der eingegebene Name (ein Spitzname genügt), der Avatar und deine Antworten; die Ergebnisse bleiben höchstens 12 Monate im Spielverlauf des Gastgebers. Bei „Geräusche raten“ und „Wer bin ich?“ kommen deine Aufnahmen und Fotos dazu. Sehen und hören können sie die Personen im Raum, gelöscht werden sie automatisch, in der Regel innerhalb weniger Tage nach dem Spiel. Das Kamerabild beim Scannen eines QR-Codes bleibt auf deinem Gerät. Wer ohne Konto Quizze erstellt oder Räume öffnet, bekommt ein technisch notwendiges Cookie und ein anonymes Gastprofil, das nach 180 Tagen ohne Nutzung gelöscht wird. Ein Konto ist freiwillig und besteht aus Benutzername und verschlüsselt gespeichertem Passwort, ohne E-Mail-Adresse; du kannst es in der App samt Inhalten löschen. Zum Schutz vor Missbrauch wird ein gekürzter Fingerabdruck der IP-Adresse höchstens eine Stunde gespeichert. Name, Avatar und Einstellungen liegen außerdem im Browser auf deinem Gerät, ebenso die Programmdateien. Mehr steht in QuizArena unter „Datenschutz und Impressum“."
+      "privacyNote": "QuizArena ist ein Online-Spiel und speichert deshalb Daten auf unserem Server. Beim Mitspielen sind das der eingegebene Name (ein Spitzname genügt), der Avatar und deine Antworten; die Ergebnisse bleiben höchstens 12 Monate im Spielverlauf des Gastgebers. Bei „Geräusche raten“ und „Wer bin ich?“ kommen deine Aufnahmen und Fotos dazu. Sehen und hören können sie die Personen im Raum, gelöscht werden sie automatisch, in der Regel innerhalb weniger Tage nach dem Spiel. Eigene Quizze mit den Bildern und Tönen, die du dafür hochlädst, bleiben gespeichert, bis du sie oder dein Profil löschst. Damit neue Fragen kommen, merkt sich QuizArena beim Gastgeber höchstens 12 Monate lang, welche Fragen schon dran waren. Das Kamerabild beim Scannen eines QR-Codes bleibt auf deinem Gerät. Wer ohne Konto Quizze erstellt oder Räume öffnet, bekommt ein technisch notwendiges Cookie und ein anonymes Gastprofil, das nach 180 Tagen ohne Nutzung gelöscht wird. Ein Konto ist freiwillig und besteht aus Benutzername und verschlüsselt gespeichertem Passwort, ohne E-Mail-Adresse; du kannst es in der App samt Inhalten löschen. Zum Schutz vor Missbrauch wird ein gekürzter Fingerabdruck der IP-Adresse höchstens eine Stunde gespeichert. Name, Avatar und Einstellungen liegen außerdem im Browser auf deinem Gerät, ebenso die Programmdateien. Mehr steht in QuizArena unter „Datenschutz und Impressum“."
     }
   ]
 }
