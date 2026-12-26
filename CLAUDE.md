@@ -30,8 +30,8 @@ Thomas (der Betreiber) hat ausdrücklich erlaubt, dass Claude Pull Requests nach
 - `src/media/apps/<id>/` – Icon, Screenshots, Promovideo je App
 - `build.mjs` – erzeugt `dist/` (Startseite, Impressum, Datenschutz, 404)
 - `src/notenatelier/` – Karls Notenatelier (eigene Web-App unter `/notenatelier/`,
-  Aufbau in der README dort). Neue Dateien auch in `sw.js` eintragen und bei
-  Änderungen die Nummer in `CACHE` erhöhen.
+  Aufbau in der README dort). Neue Dateien auch in `sw.js` eintragen
+  (die Versionsnummer für Browser setzt `build.mjs` selbst).
 - `deploy/` – Docker Compose (Port 8089) und Beispiele für den nginx-Proxy
 
 ## Regeln
