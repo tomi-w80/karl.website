@@ -65,17 +65,19 @@ function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 }
 const filled = (v) => typeof v === 'string' && v.trim() && !/^TODO/.test(v);
-const host = (url) => new URL(url).host;
+const host = (url) => { const u = new URL(url); return u.host + u.pathname.replace(/\/$/, ''); };
 const YEAR = new Date().getFullYear();
 const imp = site.impressum;
 const email = filled(imp.email) ? imp.email : '';
-const promoApp = apps.find((a) => a.promo);
+// Neue Apps stehen in apps.json unten, ihr Video kommt deshalb zuerst
+const promoApps = apps.filter((a) => a.promo).reverse();
+const promoApp = promoApps[0];
 
 function layout({ title, description, body, page }) {
   const fullTitle = title ? `${title} – ${site.title}` : site.title;
   const nav =
     page === 'home'
-      ? `<a href="#apps">Apps</a>${promoApp ? '<a href="#video">Video</a>' : ''}<a href="#karl">Über mich</a>`
+      ? `<a href="#apps">Apps</a>${promoApp ? `<a href="#video">${promoApps.length > 1 ? 'Videos' : 'Video'}</a>` : ''}<a href="#karl">Über mich</a>`
       : `<a href="/#apps">Apps</a><a href="/#karl">Über mich</a>`;
   return `<!doctype html>
 <html lang="de">
@@ -144,8 +146,9 @@ function hero() {
 </section>`;
 }
 
-function videoSection() {
-  if (!promoApp) return '';
+const videoSection = () => promoApps.map(promoSection).join('\n');
+function promoSection(promoApp, i) {
+  const id = i ? `video-${promoApp.id}` : 'video';
   const p = promoApp.promo;
   const hasVideo = p.video && exists(p.video);
   const poster = p.poster && exists(p.poster) ? p.poster : '';
@@ -161,9 +164,9 @@ function videoSection() {
         <p>Das Video zu ${esc(promoApp.version || 'der neuen Version')} ist gerade in Arbeit.<br>Bis dahin kannst du alles direkt selbst ausprobieren.</p>
         <a class="btn btn-go" href="${esc(promoApp.url)}">${esc(promoApp.name)} öffnen</a>
       </div>`;
-  return `<section class="promo app-${esc(promoApp.id)}" id="video" aria-labelledby="video-titel">
+  return `<section class="promo app-${esc(promoApp.id)}" id="${esc(id)}" aria-labelledby="${esc(id)}-titel">
   <div class="promo-head">
-    <h2 id="video-titel">${esc(p.title)}</h2>
+    <h2 id="${esc(id)}-titel">${esc(p.title)}</h2>
     <p>${esc(p.text)}</p>
   </div>
   ${media}
@@ -350,7 +353,7 @@ write('assets/apps.css', appsCss + '\n');
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: https://${site.domain}/sitemap.xml\n`);
 write(
   'sitemap.xml',
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'impressum', 'datenschutz']
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'impressum', 'datenschutz', 'notenatelier/']
     .map((p) => `  <url><loc>https://${site.domain}/${p}</loc></url>`)
     .join('\n')}\n</urlset>\n`,
 );
