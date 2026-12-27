@@ -146,16 +146,16 @@
     {
       "id": "notenatelier",
       "name": "Karls Notenatelier",
-      "version": "Version 1.0",
+      "version": "Version 4.0",
       "tagline": "Schreib deine eigene Musik.",
-      "summary": "Zeichne Noten mit dem Stift oder dem Finger, und die App macht daraus echte Noten. Du komponierst für bis zu zehn verschiedene Instrumente, hörst dein Lied sofort an und druckst es als Notenblatt aus. Am besten geht es auf einem Tablet, es läuft aber auch auf Handy und Computer.",
+      "summary": "Zeichne Noten mit dem Stift oder dem Finger, und die App macht daraus echte Noten. Du komponierst vom Klavierstück bis zum ganzen Orchester mit Chor, hörst dein Lied sofort an und druckst es als Notenblatt aus. Am besten geht es auf einem Tablet, es läuft aber auch auf Handy und Computer.",
       "features": [
-        "Handschrifterkennung für Noten, Pausen, Vorzeichen und Balken",
-        "Zehn Instrumente vom Klavier bis zum Schlagzeug",
-        "Klavier mit rechter und linker Hand",
-        "Abschnitte wie Intro, Strophe und Refrain",
+        "Handschrifterkennung für Noten, Pausen, Lautstärken und Bögen",
+        "28 Instrumente, Orchester-Vorlagen und Chor mit vier Stimmen",
+        "Lautstärken, Bögen und Wiederholungen, die man auch hört",
+        "Liedtext direkt unter den Noten, Solo bis Tutti",
         "Virtuelle Klaviatur zum Spielen und Eingeben",
-        "Wiedergabe mit Metronom, Wiederholung und Solo",
+        "Dirigentenmodus und Mischpult mit Stereo und Hall",
         "Automatisches Speichern und Sicherungskopien",
         "Export als Audio, MIDI, PDF und Projektdatei"
       ],
@@ -178,6 +178,14 @@
         {
           "src": "media/apps/notenatelier/screen-partitur.jpg",
           "alt": "Partitur mit Flöte, Klavier, Cello und Schlagzeug, die gerade gespielten Noten sind rot markiert"
+        },
+        {
+          "src": "media/apps/notenatelier/screen-orchester.jpg",
+          "alt": "Partitur für Chor und Orchester mit Lautstärken und Liedtext, darüber die Leiste mit den Zeichen"
+        },
+        {
+          "src": "media/apps/notenatelier/screen-dirigieren.jpg",
+          "alt": "Dirigentenmodus: links die Instrumente, die gerade spielen, rechts die mitlaufende Partitur"
         },
         {
           "src": "media/apps/notenatelier/screen-handschrift.jpg",
