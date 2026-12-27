@@ -166,6 +166,7 @@
         "Läuft auch offline"
       ],
       "url": "https://apps.karl-warnecke.de/notenatelier/",
+      "source": "https://github.com/tomi-w80/karl.notenatelier",
       "icon": "media/apps/notenatelier/icon.png",
       "theme": {
         "background": "#0a2a31",
