@@ -176,24 +176,16 @@
       "screenshotFormat": "landscape",
       "screenshots": [
         {
-          "src": "media/apps/notenatelier/screen-partitur.jpg",
-          "alt": "Partitur mit Flöte, Klavier, Cello und Schlagzeug, die gerade gespielten Noten sind rot markiert"
-        },
-        {
           "src": "media/apps/notenatelier/screen-orchester.jpg",
           "alt": "Partitur für Chor und Orchester mit Lautstärken und Liedtext, darüber die Leiste mit den Zeichen"
-        },
-        {
-          "src": "media/apps/notenatelier/screen-dirigieren.jpg",
-          "alt": "Dirigentenmodus: links die Instrumente, die gerade spielen, rechts die mitlaufende Partitur"
         },
         {
           "src": "media/apps/notenatelier/screen-handschrift.jpg",
           "alt": "Handschriftmodus: Eine mit dem Stift gezeichnete Note auf vergrößerten Notenlinien"
         },
         {
-          "src": "media/apps/notenatelier/screen-klaviatur.jpg",
-          "alt": "Virtuelle Klaviatur unter den Noten"
+          "src": "media/apps/notenatelier/screen-dirigieren.jpg",
+          "alt": "Dirigentenmodus: links die Instrumente, die gerade spielen, rechts die mitlaufende Partitur"
         }
       ],
       "privacyNote": "Deine Lieder, Sicherungskopien und Einstellungen werden nur im Browser auf deinem Gerät gespeichert (IndexedDB und Local Storage). Auch die Handschrifterkennung läuft vollständig auf deinem Gerät; was sie aus deinen Korrekturen lernt, bleibt dort. Für den Offline-Modus legt die App ihre Dateien und Klänge im Browser-Cache ab. Es gibt kein Konto, und nichts davon wird an den Server übertragen. Exportierte Dateien entstehen auf deinem Gerät, und du entscheidest, wem du sie gibst. Wenn du die Websitedaten im Browser löschst, sind auch die Lieder weg.",
