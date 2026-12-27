@@ -199,17 +199,17 @@
     {
       "id": "party",
       "name": "Karl Party",
-      "version": "Version 1.0",
+      "version": "Großes Update, Dezember 2026",
       "tagline": "Das Party-Brettspiel für eure Handys.",
-      "summary": "Jeder spielt auf dem eigenen Handy: Ihr würfelt euch über ein 3D-Spielbrett, kauft bei Karl Kronen und tretet nach jeder Runde in einem Minispiel an. Einer öffnet einen Raum, die anderen scannen den QR-Code oder tippen den Code ein, und schon geht es los. Sind zu wenige da, spielt der Computer mit.",
+      "summary": "Jeder spielt auf dem eigenen Handy: Ihr würfelt euch über ein 3D-Spielbrett, sammelt Items, kauft bei Karl Kronen und tretet nach jeder Runde in einem Minispiel an. Einer öffnet einen Raum, die anderen scannen den QR-Code oder tippen den Code ein, und schon geht es los. Sind zu wenige da, spielt der Computer mit.",
       "features": [
-        "Für 2 bis 8 Mitspieler, freie Plätze übernimmt der Computer",
-        "5 Welten vom Schrebergarten bis ins Weltall",
-        "14 Minispiele, zum Beispiel Kanonenhagel, Turmbau und Riesenslalom",
+        "Für 2 bis 8 Mitspieler, Computergegner in vier Stärken",
+        "8 Welten vom Schrebergarten bis zum Dino-Vulkan",
+        "59 Minispiele: jeder gegen jeden, im Team oder gemeinsam gegen Karl",
         "Spielfiguren mit eurem Selfie oder einem gezeichneten Gesicht",
-        "Kurze, normale oder lange Partie mit 4, 8 oder 12 Runden",
+        "12 Items und Verkaufsstände, zum Beispiel Goldener Pilz und Wunschwürfel",
         "Zuschauer-Ansicht für den Fernseher",
-        "Verbindung weg? Du kommst an deinen Platz zurück",
+        "Partie später fortsetzen, dazu Statistik und Erfolge",
         "Ohne Konto und ohne Anmeldung"
       ],
       "platforms": [
@@ -233,15 +233,15 @@
           "alt": "Startseite von Karl Party: Name eintragen, neuen Raum öffnen oder mit einem Code mitspielen"
         },
         {
-          "src": "media/apps/party/screen-weltraum.jpg",
-          "alt": "Spielbrett im Weltraum: Vier Figuren stehen vor einem Planeten, über ihnen zeigt der Würfel eine Sieben"
+          "src": "media/apps/party/screen-dino.jpg",
+          "alt": "Spielbrett im Dino-Vulkan: Lava läuft den Berg herunter, davor liegt der Weg mit den Feldern und der goldenen Krone"
         },
         {
-          "src": "media/apps/party/screen-minispiel.jpg",
-          "alt": "Minispiel Kanonenhagel: Die Figuren weichen auf einem Burghof den Kanonenkugeln aus"
+          "src": "media/apps/party/screen-lava.jpg",
+          "alt": "Minispiel „Der Boden ist Lava“: Drei Figuren stehen auf bröckelnden Steinplatten über glühender Lava"
         }
       ],
-      "privacyNote": "Karl Party ist ein Online-Spiel. Damit ihr zusammen spielen könnt, schickt die App deinen Namen (ein Spitzname genügt), deine Farbe, deine Spielzüge und, wenn du magst, ein Foto für deine Spielfigur an unseren Server. Das Foto ist freiwillig und wird schon auf deinem Gerät auf den gewählten Ausschnitt verkleinert. Sehen können Name und Foto alle, die mit eurem Code im Raum sind, auch Zuschauer. Alles liegt nur im Arbeitsspeicher des Servers und nicht in einer Datenbank; 15 Minuten nachdem die Letzten den Raum verlassen haben, wird es automatisch gelöscht. Es gibt kein Konto, keine Cookies und kein Tracking. Dein Name, deine Farbe, dein Foto, die Toneinstellung und dein Platz im letzten Raum werden außerdem im Browser auf deinem Gerät gespeichert (Local Storage), bis du die Websitedaten löschst."
+      "privacyNote": "Karl Party ist ein Online-Spiel. Damit ihr zusammen spielen könnt, schickt die App deinen Namen (ein Spitzname genügt), deine Farbe, deine Spielzüge und, wenn du magst, ein Foto für deine Spielfigur an unseren Server. Das Foto ist freiwillig und wird schon auf deinem Gerät auf den gewählten Ausschnitt verkleinert. Sehen können Name und Foto alle, die mit eurem Code im Raum sind, auch Zuschauer. Alles liegt nur im Arbeitsspeicher des Servers und nicht in einer Datenbank; 15 Minuten nachdem die Letzten den Raum verlassen haben, wird es automatisch gelöscht. Es gibt kein Konto, keine Cookies und kein Tracking. Dein Name, deine Farbe, dein Foto, die Lautstärke, deine Statistik, deine Erfolge und dein Platz im letzten Raum werden außerdem im Browser auf deinem Gerät gespeichert (Local Storage), bis du die Websitedaten löschst. Dazu kommt der Spielstand einer angefangenen Partie mit Namen, Farben, Talern, Kronen, Items und Positionen aller Mitspieler, aber ohne Fotos; ist die Partie zu Ende, wird er gelöscht. Der Server bekommt ihn erst, wenn du auf „Partie fortsetzen“ tippst."
     }
   ]
 }
