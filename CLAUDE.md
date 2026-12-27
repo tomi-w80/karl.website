@@ -29,9 +29,8 @@ Thomas (der Betreiber) hat ausdrücklich erlaubt, dass Claude Pull Requests nach
   (bewusst ausgewählt, nicht automatisch alle Repos)
 - `src/media/apps/<id>/` – Icon, Screenshots, Promovideo je App
 - `build.mjs` – erzeugt `dist/` (Startseite, Impressum, Datenschutz, 404)
-- `src/notenatelier/` – Karls Notenatelier (eigene Web-App unter `/notenatelier/`,
-  Aufbau in der README dort). Neue Dateien auch in `sw.js` eintragen
-  (die Versionsnummer für Browser setzt `build.mjs` selbst).
+- Karls Notenatelier liegt im Repo `tomi-w80/karl.notenatelier` und läuft in einem eigenen
+  Container. Der nginx-Proxy leitet `/notenatelier/` dorthin; hier gibt es nur Karte, Bilder und Video.
 - `deploy/` – Docker Compose (Port 8089) und Beispiele für den nginx-Proxy
 
 ## Regeln

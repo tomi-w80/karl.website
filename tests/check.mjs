@@ -25,7 +25,6 @@ for (const page of pages) {
     errors.push(`${page}: Link zu Impressum oder Datenschutz fehlt`);
   for (const [, ref] of html.matchAll(/(?:src|href|poster)="(\/[^"#?]*)"/g)) {
     if (ref === '/' || ref === '/impressum' || ref === '/datenschutz') continue;
-    if (ref.endsWith('/') && fs.existsSync(path.join(DIST, ref, 'index.html'))) continue;
     if (!fs.existsSync(path.join(DIST, ref))) errors.push(`${page}: Verweis auf ${ref}, die Datei gibt es nicht`);
   }
 }
@@ -44,5 +43,3 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(`✓ ${pages.length} Seiten, ${apps.length} App(s) geprüft`);
-
-await import('./notenatelier.mjs');

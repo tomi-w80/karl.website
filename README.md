@@ -1,6 +1,6 @@
 # Karls Apps – apps.karl-warnecke.de
 
-Homepage für Karls Apps. Statische Website (HTML + CSS, keine Cookies, keine fremden Server; JavaScript nur im Notenatelier),
+Homepage für Karls Apps. Statische Website (HTML + CSS, keine Cookies, keine fremden Server, kein JavaScript),
 gebaut aus zwei JSON-Dateien und ausgeliefert als Docker-Image hinter dem nginx-Proxy auf dem eigenen Server.
 
 - **Betrieb auf dem Server:** [`deploy/README.md`](deploy/README.md)
@@ -13,9 +13,8 @@ gebaut aus zwei JSON-Dateien und ausgeliefert als Docker-Image hinter dem nginx-
 | `content/site.json` | Texte über Karl, Avatar, Impressum- und Datenschutzangaben |
 | `src/media/` | Avatar, App-Icons, Screenshots, Promovideos |
 | `src/assets/` | Gestaltung (`site.css`) und Schrift (Bricolage Grotesque, liegt lokal – kein Google Fonts) |
-| `src/notenatelier/` | die App [Karls Notenatelier](src/notenatelier/README.md), erreichbar unter `/notenatelier/` |
 | `build.mjs` | baut `dist/` aus `content/` und `src/` (nur Node.js, keine Pakete) |
-| `tests/check.mjs` | prüft die gebauten Seiten und ruft `tests/notenatelier.mjs` auf |
+| `tests/check.mjs` | prüft die gebauten Seiten |
 | `tools/app-screenshots.cjs` | macht neue Handy-Screenshots vom Lebenssimulator |
 | `deploy/` | nginx im Container, Docker Compose, Beispielkonfiguration für den nginx-Proxy |
 
