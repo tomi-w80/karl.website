@@ -195,6 +195,53 @@
         "video": "media/apps/notenatelier/promo.mp4",
         "poster": "media/apps/notenatelier/promo-poster.jpg"
       }
+    },
+    {
+      "id": "party",
+      "name": "Karl Party",
+      "version": "Version 1.0",
+      "tagline": "Das Party-Brettspiel für eure Handys.",
+      "summary": "Jeder spielt auf dem eigenen Handy: Ihr würfelt euch über ein 3D-Spielbrett, kauft bei Karl Kronen und tretet nach jeder Runde in einem Minispiel an. Einer öffnet einen Raum, die anderen scannen den QR-Code oder tippen den Code ein, und schon geht es los. Sind zu wenige da, spielt der Computer mit.",
+      "features": [
+        "Für 2 bis 8 Mitspieler, freie Plätze übernimmt der Computer",
+        "5 Welten vom Schrebergarten bis ins Weltall",
+        "14 Minispiele, zum Beispiel Kanonenhagel, Turmbau und Riesenslalom",
+        "Spielfiguren mit eurem Selfie oder einem gezeichneten Gesicht",
+        "Kurze, normale oder lange Partie mit 4, 8 oder 12 Runden",
+        "Zuschauer-Ansicht für den Fernseher",
+        "Verbindung weg? Du kommst an deinen Platz zurück",
+        "Ohne Konto und ohne Anmeldung"
+      ],
+      "platforms": [
+        "Im Browser",
+        "Am besten auf dem Handy",
+        "Als App installierbar",
+        "Spielen mit Internet"
+      ],
+      "offline": false,
+      "url": "https://party.karl-warnecke.de",
+      "source": "https://github.com/tomi-w80/karl.party",
+      "icon": "media/apps/party/icon.png",
+      "theme": {
+        "background": "#1e1147",
+        "accent": "#ffc21a",
+        "text": "#ffffff"
+      },
+      "screenshots": [
+        {
+          "src": "media/apps/party/screen-start.jpg",
+          "alt": "Startseite von Karl Party: Name eintragen, neuen Raum öffnen oder mit einem Code mitspielen"
+        },
+        {
+          "src": "media/apps/party/screen-weltraum.jpg",
+          "alt": "Spielbrett im Weltraum: Vier Figuren stehen vor einem Planeten, über ihnen zeigt der Würfel eine Sieben"
+        },
+        {
+          "src": "media/apps/party/screen-minispiel.jpg",
+          "alt": "Minispiel Kanonenhagel: Die Figuren weichen auf einem Burghof den Kanonenkugeln aus"
+        }
+      ],
+      "privacyNote": "Karl Party ist ein Online-Spiel. Damit ihr zusammen spielen könnt, schickt die App deinen Namen (ein Spitzname genügt), deine Farbe, deine Spielzüge und, wenn du magst, ein Foto für deine Spielfigur an unseren Server. Das Foto ist freiwillig und wird schon auf deinem Gerät auf den gewählten Ausschnitt verkleinert. Sehen können Name und Foto alle, die mit eurem Code im Raum sind, auch Zuschauer. Alles liegt nur im Arbeitsspeicher des Servers und nicht in einer Datenbank; 15 Minuten nachdem die Letzten den Raum verlassen haben, wird es automatisch gelöscht. Es gibt kein Konto, keine Cookies und kein Tracking. Dein Name, deine Farbe, dein Foto, die Toneinstellung und dein Platz im letzten Raum werden außerdem im Browser auf deinem Gerät gespeichert (Local Storage), bis du die Websitedaten löschst."
     }
   ]
 }

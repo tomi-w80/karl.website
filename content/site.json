@@ -35,13 +35,13 @@
     "logRetentionDays": 7,
     "ipAnonymized": true,
     "supervisoryAuthority": "Landesbeauftragte für den Datenschutz Sachsen-Anhalt, Otto-von-Guericke-Straße 34a, 39104 Magdeburg",
-    "lastUpdated": "2026-12-26"
+    "lastUpdated": "2026-12-27"
   },
   "links": {
     "github": "https://github.com/tomi-w80"
   },
   "news": {
-    "text": "Neu: Karls Notenatelier",
-    "href": "#app-notenatelier"
+    "text": "Neu: Karl Party",
+    "href": "#app-party"
   }
 }
