@@ -73,7 +73,9 @@ const email = filled(imp.email) ? imp.email : '';
 const promoApps = apps.filter((a) => a.promo).reverse();
 const promoApp = promoApps[0];
 // site.json → tour: Video über alle Apps, steht vor den Videos der einzelnen Apps
-const promos = [...(site.tour?.video ? [{ id: 'tour', name: site.title, url: '#apps', promo: site.tour }] : []), ...promoApps];
+const promos = [...(site.tour?.video ? [{ id: 'tour', name: site.title, url: '#apps', promo: site.tour }] : []),
+  // Weitere Videos einer App (morePromos) folgen direkt nach ihrem ersten
+  ...promoApps.flatMap((a) => [a, ...(a.morePromos || []).map((promo, n) => ({ ...a, promo, nr: n + 2 }))])];
 
 function layout({ title, description, body, page }) {
   const fullTitle = title ? `${title} – ${site.title}` : site.title;
@@ -150,7 +152,7 @@ function hero() {
 
 const videoSection = () => promos.map(promoSection).join('\n');
 function promoSection(promoApp, i) {
-  const id = i ? `video-${promoApp.id}` : 'video';
+  const id = i ? `video-${promoApp.id}${promoApp.nr ? `-${promoApp.nr}` : ''}` : 'video';
   const p = promoApp.promo;
   const hasVideo = p.video && exists(p.video);
   const poster = p.poster && exists(p.poster) ? p.poster : '';
