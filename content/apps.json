@@ -146,15 +146,15 @@
     {
       "id": "notenatelier",
       "name": "Karls Notenatelier",
-      "version": "Version 4.1",
+      "version": "Version 4.2",
       "tagline": "Schreib deine eigene Musik.",
       "summary": "Zeichne Noten mit dem Stift oder dem Finger, und die App macht daraus echte Noten. Du komponierst vom Klavierstück bis zum ganzen Orchester mit Chor, hörst dein Lied sofort an und druckst es als Notenblatt aus. Am besten geht es auf einem Tablet, es läuft aber auch auf Handy und Computer.",
       "features": [
         "Handschrifterkennung für Noten, Pausen, Lautstärken und Bögen",
-        "28 Instrumente, Orchester-Vorlagen und Chor mit vier Stimmen",
+        "28 Instrumente, Orchester-Vorlagen und ein Chor, der deinen Liedtext singt",
         "Lautstärken, Bögen und Wiederholungen, die man auch hört",
         "Liedtext direkt unter den Noten, Solo bis Tutti",
-        "Virtuelle Klaviatur zum Spielen und Eingeben",
+        "Virtuelle Klaviatur, die deinen Rhythmus als Noten mitschreibt",
         "Dirigentenmodus und Mischpult mit Stereo und Hall",
         "Automatisches Speichern und Sicherungskopien",
         "Export als Audio, MIDI, PDF und Projektdatei"
@@ -188,7 +188,7 @@
           "alt": "Dirigentenmodus: links die Instrumente, die gerade spielen, rechts die mitlaufende Partitur"
         }
       ],
-      "privacyNote": "Deine Lieder, Sicherungskopien und Einstellungen werden nur im Browser auf deinem Gerät gespeichert (IndexedDB und Local Storage). Auch die Handschrifterkennung läuft vollständig auf deinem Gerät; was sie aus deinen Korrekturen lernt, bleibt dort. Für den Offline-Modus legt die App ihre Dateien und Klänge im Browser-Cache ab. Es gibt kein Konto, und nichts davon wird an den Server übertragen. Exportierte Dateien entstehen auf deinem Gerät, und du entscheidest, wem du sie gibst. Wenn du die Websitedaten im Browser löschst, sind auch die Lieder weg.",
+      "privacyNote": "Deine Lieder, Sicherungskopien und Einstellungen werden nur im Browser auf deinem Gerät gespeichert (IndexedDB und Local Storage). Auch der Gesang des Chors und die Handschrifterkennung laufen vollständig auf deinem Gerät; was die Erkennung aus deinen Korrekturen lernt, bleibt dort. Für den Offline-Modus legt die App ihre Dateien und Klänge im Browser-Cache ab. Es gibt kein Konto, und nichts davon wird an den Server übertragen. Exportierte Dateien entstehen auf deinem Gerät, und du entscheidest, wem du sie gibst. Wenn du die Websitedaten im Browser löschst, sind auch die Lieder weg.",
       "promo": {
         "title": "Neu: Karls Notenatelier",
         "text": "Noten mit dem Stift zeichnen, auf der Klaviatur spielen und das ganze Lied anhören. Die Musik im Video kommt direkt aus der App.",
