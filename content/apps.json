@@ -159,7 +159,7 @@
         "Bühne zum Selbstaufstellen, im Konzertsaal, Opernhaus, Tonstudio, in der Kirche oder der Kathedrale",
         "Liedtext direkt unter den Noten",
         "Tempowechsel, Fermaten, Wiederholungen und ein virtueller Dirigent",
-        "Vier Beispiellieder, darunter das Rocklied „Lauter als der Regen“, und ganze Abschnitte lassen sich kopieren",
+        "Fünf Beispiellieder, darunter Karls Lied „Der Ausstieg“, und ganze Abschnitte lassen sich kopieren",
         "Export als MP3, WAV, MIDI, MusicXML, PDF und Projektdatei"
       ],
       "platforms": [
@@ -195,6 +195,7 @@
       "promo": {
         "title": "„Der Ausstieg“: ein eigenes Lied von Karl",
         "text": "Alle Noten hat Karl selbst im Notenatelier geschrieben, für Klavier, Bläser, Streicher und Chor. Es geht um jemanden, der jeden Morgen im selben Zug sitzt und eines Tages einfach aussteigt.",
+        "link": { "text": "Alle Lieder anhören", "href": "/lieder" },
         "video": "media/apps/notenatelier/promo-ausstieg.mp4",
         "poster": "media/apps/notenatelier/promo-ausstieg-poster.jpg"
       },

@@ -1,0 +1,99 @@
+{
+  "_hinweis": "Seite /lieder: Karls eigene Lieder, das oberste zuerst. audio und cover liegen in src/media/lieder/. lyrics: Strophen als Listen von Zeilen. link ist optional.",
+  "title": "Karls Lieder",
+  "intro": "Diese Lieder habe ich selbst im Notenatelier komponiert. Drück einfach auf Abspielen.",
+  "songs": [
+    {
+      "id": "ausstieg",
+      "title": "Der Ausstieg",
+      "length": "1:32",
+      "text": "Für Chor, Klavier, Flöte, Saxofon, Posaune und Cello.",
+      "audio": "media/lieder/ausstieg.mp3",
+      "cover": "media/lieder/ausstieg.svg",
+      "coverAlt": "Jemand steigt mit erhobenen Armen aus einem Zug",
+      "lyrics": [
+        [
+          "Jeden Morgen gleiche Gleise,",
+          "alle fahren, alle leise."
+        ],
+        [
+          "Nächster Halt: Ich! Hier steig ich aus!",
+          "Und die Welt wird groß, ohne Fahrplan."
+        ],
+        [
+          "Nächster Halt: Ich! Hier fang ich an!",
+          "Und mein Herz schlägt laut, ohne Fahrplan."
+        ],
+        [
+          "Und ich dreh mich nicht um, Wind im Rücken,",
+          "Licht vor Augen, ich bin draußen. Frei!"
+        ]
+      ],
+      "links": [
+        {
+          "text": "Video ansehen",
+          "href": "/#video-notenatelier"
+        },
+        {
+          "text": "Im Notenatelier öffnen",
+          "href": "https://apps.karl-warnecke.de/notenatelier/"
+        }
+      ],
+      "note": "Im Notenatelier findest du es unter „Meine Lieder“ bei den Beispielliedern."
+    },
+    {
+      "id": "komm-zu-uns",
+      "title": "Komm zu uns",
+      "length": "0:56",
+      "text": "Für Chor, Klavier, Flöte, Violine und Cello.",
+      "audio": "media/lieder/komm-zu-uns.mp3",
+      "cover": "media/lieder/komm-zu-uns.svg",
+      "coverAlt": "Fünf Leute stehen mit erhobenen Armen im Kreis, darüber ein Herz",
+      "lyrics": [
+        [
+          "Komm zu uns, komm, komm,",
+          "wir machen die Welt besser",
+          "und machen, dass die Sonne morgen scheint."
+        ],
+        [
+          "Komm, komm, komm zu uns.",
+          "Der Tag ist früh, noch können wir es retten,",
+          "damit morgen es wieder scheint."
+        ]
+      ]
+    },
+    {
+      "id": "marsch",
+      "title": "Auf zum Marsch in die Berge",
+      "length": "1:10",
+      "text": "Für Chor, Saxofon, zwei Flöten, Klavier, Pauke und Streicher.",
+      "audio": "media/lieder/marsch.mp3",
+      "cover": "media/lieder/marsch.svg",
+      "coverAlt": "Fünf Wanderer mit Rucksack gehen hintereinander einen Berg hinauf",
+      "lyrics": [
+        [
+          "Wir machen uns auf den Weg",
+          "zu dem Marsch in die Berge."
+        ]
+      ]
+    },
+    {
+      "id": "sonnenaufgang",
+      "title": "Sonnenaufgang",
+      "length": "1:29",
+      "text": "Für Klavier, Trompete, Violine, Cello, Flöte und Sopran.",
+      "audio": "media/lieder/sonnenaufgang.mp3",
+      "cover": "media/lieder/sonnenaufgang.svg",
+      "coverAlt": "Die Sonne geht über dem Meer auf"
+    },
+    {
+      "id": "abgang",
+      "title": "Der Abgang",
+      "length": "1:20",
+      "text": "Für Klavier, Bass, Violine, Schlagzeug, Flöte und Cello.",
+      "audio": "media/lieder/abgang.mp3",
+      "cover": "media/lieder/abgang.svg",
+      "coverAlt": "Jemand mit Hut winkt im Scheinwerferlicht zwischen roten Vorhängen"
+    }
+  ]
+}

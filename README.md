@@ -63,6 +63,11 @@ Eintrag in `content/apps.json` ergänzen, Bilder nach `src/media/apps/<id>/` leg
 
 Screenshots am besten 390 × 844 Pixel (oder doppelt so groß) im Hochformat.
 
+## Karls Lieder
+
+Die Seite `/lieder` entsteht aus `content/songs.json`. Neues Lied: MP3 (aus dem Notenatelier, etwa −15 LUFS)
+und quadratisches Cover nach `src/media/lieder/` legen und in `songs` eintragen. `lyrics`, `links` und `note` sind optional.
+
 ## Avatar und Promovideo
 
 - **Avatar:** Bild nach `src/media/` legen (quadratisch, mindestens 800 × 800) und in `content/site.json`

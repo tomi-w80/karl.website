@@ -27,8 +27,9 @@ Thomas (der Betreiber) hat ausdrücklich erlaubt, dass Claude Pull Requests nach
 - `content/site.json` – Impressum, Datenschutz, Avatar, Sprechblase (`news`)
 - `content/apps.json` – nur die Apps, die auf der Seite erscheinen sollen
   (bewusst ausgewählt, nicht automatisch alle Repos)
+- `content/songs.json` – Karls eigene Lieder für die Seite `/lieder`, Dateien in `src/media/lieder/`
 - `src/media/apps/<id>/` – Icon, Screenshots, Promovideo je App
-- `build.mjs` – erzeugt `dist/` (Startseite, Impressum, Datenschutz, 404)
+- `build.mjs` – erzeugt `dist/` (Startseite, Lieder, Impressum, Datenschutz, 404)
 - Karls Notenatelier liegt im Repo `tomi-w80/karl.notenatelier` und läuft in einem eigenen
   Container. Der nginx-Proxy leitet `/notenatelier/` dorthin; hier gibt es nur Karte, Bilder und Video.
 - `deploy/` – Docker Compose (Port 8089) und Beispiele für den nginx-Proxy

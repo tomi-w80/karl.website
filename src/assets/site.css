@@ -558,6 +558,77 @@ p {
   color: var(--violet);
 }
 
+/* ---------- Karls Lieder ---------- */
+.songs {
+  width: var(--page);
+  margin: 0 auto;
+  padding: clamp(1.5rem, 5vw, 3.5rem) 0 clamp(3rem, 7vw, 6rem);
+}
+.songs-head {
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+}
+.songs-head h1 {
+  font-size: clamp(3.2rem, 9.5vw, 7.4rem);
+  font-stretch: 76%;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.25rem;
+}
+.song {
+  display: grid;
+  grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  scroll-margin-top: 1.5rem;
+}
+.song:has([open]) {
+  align-items: start;
+}
+.song + .song {
+  margin-top: clamp(2.75rem, 6vw, 4.5rem);
+}
+.song-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+}
+.song h2 {
+  margin-bottom: 0.75rem;
+}
+.song audio {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+}
+.song-lyrics {
+  margin-top: 1rem;
+}
+.song-lyrics summary {
+  width: fit-content;
+  padding: 0.4rem 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+.song-lyrics p {
+  margin: 0.6rem 0 0;
+}
+.song-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0.75rem 0 0;
+}
+.song-links a {
+  padding: 0.4rem 0;
+  font-weight: 700;
+  color: var(--violet);
+}
+.song-note {
+  margin: 0.35rem 0 0;
+  color: var(--ink-soft);
+}
+
 /* ---------- Impressum, Datenschutz ---------- */
 .legal {
   width: var(--page);
@@ -679,7 +750,8 @@ p {
   .top nav a {
     padding: 0.35rem 0.55rem;
   }
-  .app-features {
+  .app-features,
+  .song {
     grid-template-columns: 1fr;
   }
   .about {

@@ -12,12 +12,14 @@ const strict = process.argv.includes('--strict');
 
 const site = readJson('content/site.json');
 const { apps } = readJson('content/apps.json');
+const lieder = readJson('content/songs.json');
 
 // ---------- Prüfungen ----------
 const problems = [];
 const todos = [];
 findTodos(site, 'site.json', todos);
 findTodos(apps, 'apps.json', todos);
+findTodos(lieder, 'songs.json', todos);
 
 const ids = new Set();
 for (const app of apps) {
@@ -35,6 +37,10 @@ for (const app of apps) {
   for (const file of [app.icon, ...(app.screenshots || []).map((s) => s.src)]) {
     if (file && !exists(file)) problems.push(`Datei fehlt: src/${file}`);
   }
+}
+for (const s of lieder.songs) {
+  if (!/^[a-z0-9-]+$/.test(s.id || '') || !s.title) problems.push(`songs.json: Lied "${s.id || s.title || '?'}" braucht id (a-z, 0-9, -) und title`);
+  for (const file of [s.audio, s.cover]) if (!file || !exists(file)) problems.push(`songs.json: ${s.id}: Datei fehlt: src/${file}`);
 }
 if (!exists(site.developer.avatar)) problems.push(`Datei fehlt: src/${site.developer.avatar}`);
 
@@ -81,8 +87,8 @@ function layout({ title, description, body, page }) {
   const fullTitle = title ? `${title} – ${site.title}` : site.title;
   const nav =
     page === 'home'
-      ? `<a href="#apps">Apps</a>${promos.length ? `<a href="#video">${promos.length > 1 ? 'Videos' : 'Video'}</a>` : ''}<a href="#karl">Über mich</a>`
-      : `<a href="/#apps">Apps</a><a href="/#karl">Über mich</a>`;
+      ? `<a href="#apps">Apps</a>${promos.length ? `<a href="#video">${promos.length > 1 ? 'Videos' : 'Video'}</a>` : ''}<a href="/lieder">Lieder</a><a href="#karl">Über mich</a>`
+      : `<a href="/#apps">Apps</a><a href="/lieder"${page === 'lieder' ? ' aria-current="page"' : ''}>Lieder</a><a href="/#karl">Über mich</a>`;
   return `<!doctype html>
 <html lang="de">
 <head>
@@ -171,7 +177,7 @@ function promoSection(promoApp, i) {
   return `<section class="promo app-${esc(promoApp.id)}" id="${esc(id)}" aria-labelledby="${esc(id)}-titel">
   <div class="promo-head">
     <h2 id="${esc(id)}-titel">${esc(p.title)}</h2>
-    <p>${esc(p.text)}</p>
+    <p>${esc(p.text)}${p.link ? ` <a href="${esc(p.link.href)}">${esc(p.link.text)}</a>` : ''}</p>
   </div>
   ${media}
 </section>`;
@@ -239,6 +245,31 @@ ${videoSection()}
 ${aboutSection()}`,
 });
 
+// ---------- Karls Lieder ----------
+const songItem = (s) => `<article class="song" id="${esc(s.id)}" aria-labelledby="l-${esc(s.id)}">
+  <img class="song-cover" src="/${esc(s.cover)}" alt="${esc(s.coverAlt)}" width="400" height="400">
+  <div class="song-body">
+    <h2 id="l-${esc(s.id)}">${esc(s.title)}</h2>
+    <p>${esc(s.text)} Dauer ${esc(s.length)} Minuten.</p>
+    <audio controls preload="none" src="/${esc(s.audio)}" aria-labelledby="l-${esc(s.id)}"></audio>
+    ${s.lyrics?.length ? `<details class="song-lyrics"><summary>Liedtext</summary>${s.lyrics.map((v) => `<p>${v.map(esc).join('<br>')}</p>`).join('')}</details>` : ''}
+    ${s.links?.length ? `<p class="song-links">${s.links.map((l) => `<a href="${esc(l.href)}">${esc(l.text)}</a>`).join('')}</p>` : ''}
+    ${s.note ? `<p class="song-note">${esc(s.note)}</p>` : ''}
+  </div>
+</article>`;
+const liederSeite = layout({
+  page: 'lieder',
+  title: lieder.title,
+  description: 'Selbst komponierte Lieder von Karl zum Anhören, geschrieben im Notenatelier.',
+  body: `<div class="songs">
+<header class="songs-head">
+<h1>${esc(lieder.title)}</h1>
+<p class="lead">${esc(lieder.intro)}</p>
+</header>
+${lieder.songs.map(songItem).join('\n')}
+</div>`,
+});
+
 // ---------- Impressum ----------
 const todo = (v) => (filled(v) ? esc(v) : '<mark>fehlt noch</mark>');
 const impressum = layout({
@@ -262,7 +293,7 @@ ${
 <h2>Haftung für Links</h2>
 <p>Diese Website enthält Links zu externen Websites, auf deren Inhalte wir keinen Einfluss haben. Für diese Inhalte ist der jeweilige Anbieter verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir solche Links umgehend.</p>
 <h2>Urheberrecht</h2>
-<p>Texte, Bilder, Videos und Apps auf dieser Website hat ${esc(site.developer.fullName || site.developer.name)} erstellt, soweit nicht anders angegeben. Der Quellcode der Apps steht auf GitHub unter der dort genannten Lizenz.</p>
+<p>Texte, Bilder, Lieder, Videos und Apps auf dieser Website hat ${esc(site.developer.fullName || site.developer.name)} erstellt, soweit nicht anders angegeben. Der Quellcode der Apps steht auf GitHub unter der dort genannten Lizenz.</p>
 </article>`,
 });
 
@@ -350,6 +381,7 @@ fs.rmSync(OUT, { recursive: true, force: true });
 fs.cpSync(SRC, OUT, { recursive: true });
 const write = (file, content) => fs.writeFileSync(path.join(OUT, file), content);
 write('index.html', home);
+write('lieder.html', liederSeite);
 write('impressum.html', impressum);
 write('datenschutz.html', datenschutz);
 write('404.html', notFound);
@@ -358,7 +390,7 @@ write('robots.txt', `User-agent: *\nAllow: /\nSitemap: https://${site.domain}/si
 // Das Notenatelier läuft unter derselben Adresse, aber in einem eigenen Container
 write(
   'sitemap.xml',
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'impressum', 'datenschutz', 'notenatelier/']
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', 'lieder', 'impressum', 'datenschutz', 'notenatelier/']
     .map((p) => `  <url><loc>https://${site.domain}/${p}</loc></url>`)
     .join('\n')}\n</urlset>\n`,
 );
