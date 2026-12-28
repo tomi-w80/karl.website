@@ -190,10 +190,10 @@
       ],
       "privacyNote": "Deine Lieder, Sicherungskopien und Einstellungen werden nur im Browser auf deinem Gerät gespeichert (IndexedDB und Local Storage). Auch der Gesang des Chors und die Handschrifterkennung laufen vollständig auf deinem Gerät; was die Erkennung aus deinen Korrekturen lernt, bleibt dort. Für den Offline-Modus legt die App ihre Dateien und Klänge im Browser-Cache ab. Es gibt kein Konto, und nichts davon wird an den Server übertragen. Exportierte Dateien entstehen auf deinem Gerät, und du entscheidest, wem du sie gibst. Wenn du die Websitedaten im Browser löschst, sind auch die Lieder weg.",
       "promo": {
-        "title": "Neu: Karls Notenatelier",
-        "text": "Noten mit dem Stift zeichnen, auf der Klaviatur spielen und das ganze Lied anhören. Die Musik im Video kommt direkt aus der App.",
-        "video": "media/apps/notenatelier/promo.mp4",
-        "poster": "media/apps/notenatelier/promo-poster.jpg"
+        "title": "Neu im Notenatelier: Der Chor singt mit",
+        "text": "Noten mit dem Stift zeichnen, auf der Klaviatur im eigenen Rhythmus spielen, den Chor den Liedtext singen lassen und das ganze Orchester dirigieren. Musik und Gesang im Video kommen direkt aus der App.",
+        "video": "media/apps/notenatelier/promo-chor.mp4",
+        "poster": "media/apps/notenatelier/promo-chor-poster.jpg"
       }
     },
     {
