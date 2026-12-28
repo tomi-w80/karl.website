@@ -581,6 +581,9 @@ p {
   align-items: center;
   scroll-margin-top: 1.5rem;
 }
+.song-film {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+}
 .song:has([open]) {
   align-items: start;
 }
@@ -751,7 +754,8 @@ p {
     padding: 0.35rem 0.55rem;
   }
   .app-features,
-  .song {
+  .song,
+  .song-film {
     grid-template-columns: 1fr;
   }
   .about {
