@@ -193,11 +193,19 @@
       ],
       "privacyNote": "Deine Lieder, Sicherungskopien und Einstellungen werden nur im Browser auf deinem Gerät gespeichert (IndexedDB und Local Storage). Auch der Gesang des Chors und die Handschrifterkennung laufen vollständig auf deinem Gerät; was die Erkennung aus deinen Korrekturen lernt, bleibt dort. Für den Offline-Modus legt die App ihre Dateien und Klänge im Browser-Cache ab. Es gibt kein Konto, und nichts davon wird an den Server übertragen. Exportierte Dateien entstehen auf deinem Gerät, und du entscheidest, wem du sie gibst. Wenn du die Websitedaten im Browser löschst, sind auch die Lieder weg.",
       "promo": {
-        "title": "„Lauter als der Regen“: ein Rocksong aus dem Notenatelier",
-        "text": "Das ganze Lied ist in der App entstanden: Chor, Gitarre, Klavier, Bass und Schlagzeug. Du findest es im Notenatelier unter „Meine Lieder“ bei den Beispielliedern und kannst es dort selbst verändern.",
-        "video": "media/apps/notenatelier/promo-rock2.mp4",
-        "poster": "media/apps/notenatelier/promo-rock-poster.jpg"
-      }
+        "title": "„Der Ausstieg“: ein eigenes Lied von Karl",
+        "text": "Alle Noten hat Karl selbst im Notenatelier geschrieben, für Klavier, Bläser, Streicher und Chor. Es geht um jemanden, der jeden Morgen im selben Zug sitzt und eines Tages einfach aussteigt.",
+        "video": "media/apps/notenatelier/promo-ausstieg.mp4",
+        "poster": "media/apps/notenatelier/promo-ausstieg-poster.jpg"
+      },
+      "morePromos": [
+        {
+          "title": "„Lauter als der Regen“: ein Rocksong aus dem Notenatelier",
+          "text": "Das ganze Lied ist in der App entstanden: Chor, Gitarre, Klavier, Bass und Schlagzeug. Du findest es im Notenatelier unter „Meine Lieder“ bei den Beispielliedern und kannst es dort selbst verändern.",
+          "video": "media/apps/notenatelier/promo-rock2.mp4",
+          "poster": "media/apps/notenatelier/promo-rock-poster.jpg"
+        }
+      ]
     },
     {
       "id": "party",

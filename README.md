@@ -56,7 +56,8 @@ Eintrag in `content/apps.json` ergänzen, Bilder nach `src/media/apps/<id>/` leg
     "text": "…",
     "video": "media/apps/meine-app/promo.mp4",
     "poster": "media/apps/meine-app/promo-poster.jpg"
-  }
+  },
+  "morePromos": [{ "title": "…", "text": "…", "video": "…", "poster": "…" }]   // optional: weitere Videos dieser App, darunter
 }
 ```
 
