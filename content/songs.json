@@ -1,14 +1,14 @@
 {
   "_hinweis": "Seite /lieder: Karls eigene Lieder, das oberste zuerst. audio, cover, video und poster liegen in src/media. lyrics: Strophen als Listen von Zeilen. video (mit poster), lyrics, links und note sind optional; ohne video steht das cover da.",
   "title": "Karls Lieder",
-  "intro": "Diese Lieder habe ich selbst im Notenatelier komponiert, und zu jedem gibt es ein Video.",
+  "intro": "Diese Lieder habe ich selbst im Notenatelier komponiert. Bei vier davon singe ich auch selbst, und der Computer hat meine Stimme auf die richtigen Töne geschoben.",
   "songs": [
     {
       "id": "ausstieg",
       "title": "Der Ausstieg",
-      "length": "1:32",
-      "text": "Für Chor, Klavier, Flöte, Saxofon, Posaune und Cello.",
-      "audio": "media/lieder/ausstieg.mp3",
+      "length": "1:34",
+      "text": "Gesungen von mir, dazu Chor, Klavier, Flöte, Saxofon, Posaune und Cello.",
+      "audio": "media/lieder/ausstieg-karl.mp3",
       "cover": "media/lieder/ausstieg.svg",
       "coverAlt": "Jemand steigt mit erhobenen Armen aus einem Zug",
       "lyrics": [
@@ -35,16 +35,16 @@
           "href": "https://apps.karl-warnecke.de/notenatelier/"
         }
       ],
-      "note": "Im Notenatelier findest du es unter „Meine Lieder“ bei den Beispielliedern.",
-      "video": "media/apps/notenatelier/promo-ausstieg.mp4",
-      "poster": "media/apps/notenatelier/promo-ausstieg-poster.jpg"
+      "note": "Im Notenatelier findest du es unter „Meine Lieder“ bei den Beispielliedern. Dort singt der Computer-Chor.",
+      "video": "media/lieder/ausstieg-karl-video.mp4",
+      "poster": "media/lieder/ausstieg-karl-poster.jpg"
     },
     {
       "id": "komm-zu-uns",
       "title": "Komm zu uns",
-      "length": "0:57",
-      "text": "Für Chor, Klavier, Flöte, Violine und Cello.",
-      "audio": "media/lieder/komm-zu-uns-2.mp3",
+      "length": "1:12",
+      "text": "Gesungen von mir, dazu Chor, Klavier, Flöte, Violine und Cello.",
+      "audio": "media/lieder/komm-zu-uns-karl.mp3",
       "cover": "media/lieder/komm-zu-uns.svg",
       "coverAlt": "Fünf Leute stehen mit erhobenen Armen im Kreis, darüber ein Herz",
       "lyrics": [
@@ -63,15 +63,15 @@
           "wir sind schon da. Komm!"
         ]
       ],
-      "video": "media/lieder/komm-zu-uns-video.mp4",
-      "poster": "media/lieder/komm-zu-uns-poster.jpg"
+      "video": "media/lieder/komm-zu-uns-karl-video.mp4",
+      "poster": "media/lieder/komm-zu-uns-karl-poster.jpg"
     },
     {
       "id": "marsch",
       "title": "Auf zum Marsch in die Berge",
       "length": "1:12",
-      "text": "Für Chor, Saxofon, zwei Flöten, Klavier, Pauke und Streicher.",
-      "audio": "media/lieder/marsch-2.mp3",
+      "text": "Gesungen von mir, dazu Chor, Saxofon, zwei Flöten, Klavier, Pauke und Streicher.",
+      "audio": "media/lieder/marsch-karl.mp3",
       "cover": "media/lieder/marsch.svg",
       "coverAlt": "Fünf Wanderer mit Rucksack gehen hintereinander einen Berg hinauf",
       "lyrics": [
@@ -95,19 +95,19 @@
           "Wolken ziehn an uns vorbei. Hey!"
         ]
       ],
-      "video": "media/lieder/marsch-video.mp4",
-      "poster": "media/lieder/marsch-poster.jpg"
+      "video": "media/lieder/marsch-karl-video.mp4",
+      "poster": "media/lieder/marsch-karl-poster.jpg"
     },
     {
       "id": "sonnenaufgang",
       "title": "Sonnenaufgang",
       "length": "1:31",
-      "text": "Für Klavier, Trompete, Violine, Cello, Flöte und Sopran.",
-      "audio": "media/lieder/sonnenaufgang-2.mp3",
+      "text": "Gesungen von mir, dazu Klavier, Trompete, Violine, Cello und Flöte.",
+      "audio": "media/lieder/sonnenaufgang-karl.mp3",
       "cover": "media/lieder/sonnenaufgang.svg",
       "coverAlt": "Die Sonne geht über dem Meer auf",
-      "video": "media/lieder/sonnenaufgang-video.mp4",
-      "poster": "media/lieder/sonnenaufgang-poster.jpg",
+      "video": "media/lieder/sonnenaufgang-karl-video.mp4",
+      "poster": "media/lieder/sonnenaufgang-karl-poster.jpg",
       "lyrics": [
         [
           "Noch ist alles still und dunkel,",
