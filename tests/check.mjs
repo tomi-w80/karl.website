@@ -36,7 +36,7 @@ for (const app of apps) {
 }
 for (const [, id] of index.matchAll(/href="#([^"]+)"/g)) if (!index.includes(`id="${id}"`)) errors.push(`Startseite: Sprungziel #${id} gibt es nicht`);
 const { songs } = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/songs.json'), 'utf8')), lieder = fs.readFileSync(path.join(DIST, 'lieder.html'), 'utf8');
-for (const s of songs) if (!lieder.includes(`id="${s.id}"`) || !lieder.includes(`src="/${s.audio}"`)) errors.push(`Lied ${s.id} fehlt auf /lieder`);
+for (const s of songs) if (!lieder.includes(`id="${s.id}"`) || !lieder.includes(`src="/${s.audio}"`) || (s.video && !lieder.includes(`src="/${s.video}"`))) errors.push(`Lied ${s.id} fehlt auf /lieder`);
 for (const [, id] of lieder.matchAll(/href="\/#([^"]+)"/g)) if (!index.includes(`id="${id}"`)) errors.push(`Lieder: Sprungziel /#${id} gibt es nicht`);
 const datenschutz = fs.readFileSync(path.join(DIST, 'datenschutz.html'), 'utf8');
 for (const app of apps) if (!datenschutz.includes(app.name)) errors.push(`Datenschutz erwähnt App ${app.name} nicht`);

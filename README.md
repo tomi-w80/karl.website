@@ -67,6 +67,7 @@ Screenshots am besten 390 × 844 Pixel (oder doppelt so groß) im Hochformat.
 
 Die Seite `/lieder` entsteht aus `content/songs.json`. Neues Lied: MP3 (aus dem Notenatelier, etwa −15 LUFS)
 und quadratisches Cover nach `src/media/lieder/` legen und in `songs` eintragen. `lyrics`, `links` und `note` sind optional.
+Mit `video` und `poster` steht statt des Covers das Video da. Geänderte Tondateien und Videos brauchen einen neuen Namen (Cache).
 
 ## Avatar und Promovideo
 

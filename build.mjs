@@ -40,7 +40,7 @@ for (const app of apps) {
 }
 for (const s of lieder.songs) {
   if (!/^[a-z0-9-]+$/.test(s.id || '') || !s.title) problems.push(`songs.json: Lied "${s.id || s.title || '?'}" braucht id (a-z, 0-9, -) und title`);
-  for (const file of [s.audio, s.cover]) if (!file || !exists(file)) problems.push(`songs.json: ${s.id}: Datei fehlt: src/${file}`);
+  for (const file of [s.audio, s.cover, ...(s.video ? [s.video, s.poster] : [])]) if (!file || !exists(file)) problems.push(`songs.json: ${s.id}: Datei fehlt: src/${file}`);
 }
 if (!exists(site.developer.avatar)) problems.push(`Datei fehlt: src/${site.developer.avatar}`);
 
@@ -246,8 +246,8 @@ ${aboutSection()}`,
 });
 
 // ---------- Karls Lieder ----------
-const songItem = (s) => `<article class="song" id="${esc(s.id)}" aria-labelledby="l-${esc(s.id)}">
-  <img class="song-cover" src="/${esc(s.cover)}" alt="${esc(s.coverAlt)}" width="400" height="400">
+const songItem = (s) => `<article class="song${s.video ? ' song-film' : ''}" id="${esc(s.id)}" aria-labelledby="l-${esc(s.id)}">
+  ${s.video ? `<video class="promo-video" controls preload="none" playsinline poster="/${esc(s.poster)}" src="/${esc(s.video)}" aria-label="Video zu ${esc(s.title)}"></video>` : `<img class="song-cover" src="/${esc(s.cover)}" alt="${esc(s.coverAlt)}" width="400" height="400">`}
   <div class="song-body">
     <h2 id="l-${esc(s.id)}">${esc(s.title)}</h2>
     <p>${esc(s.text)} Dauer ${esc(s.length)} Minuten.</p>
@@ -260,7 +260,7 @@ const songItem = (s) => `<article class="song" id="${esc(s.id)}" aria-labelledby
 const liederSeite = layout({
   page: 'lieder',
   title: lieder.title,
-  description: 'Selbst komponierte Lieder von Karl zum Anhören, geschrieben im Notenatelier.',
+  description: 'Selbst komponierte Lieder von Karl zum Anhören und Ansehen, geschrieben im Notenatelier.',
   body: `<div class="songs">
 <header class="songs-head">
 <h1>${esc(lieder.title)}</h1>

@@ -1,7 +1,7 @@
 {
-  "_hinweis": "Seite /lieder: Karls eigene Lieder, das oberste zuerst. audio und cover liegen in src/media/lieder/. lyrics: Strophen als Listen von Zeilen. link ist optional.",
+  "_hinweis": "Seite /lieder: Karls eigene Lieder, das oberste zuerst. audio, cover, video und poster liegen in src/media. lyrics: Strophen als Listen von Zeilen. video (mit poster), lyrics, links und note sind optional; ohne video steht das cover da.",
   "title": "Karls Lieder",
-  "intro": "Diese Lieder habe ich selbst im Notenatelier komponiert. Drück einfach auf Abspielen.",
+  "intro": "Diese Lieder habe ich selbst im Notenatelier komponiert, und zu jedem gibt es ein Video.",
   "songs": [
     {
       "id": "ausstieg",
@@ -31,22 +31,20 @@
       ],
       "links": [
         {
-          "text": "Video ansehen",
-          "href": "/#video-notenatelier"
-        },
-        {
           "text": "Im Notenatelier öffnen",
           "href": "https://apps.karl-warnecke.de/notenatelier/"
         }
       ],
-      "note": "Im Notenatelier findest du es unter „Meine Lieder“ bei den Beispielliedern."
+      "note": "Im Notenatelier findest du es unter „Meine Lieder“ bei den Beispielliedern.",
+      "video": "media/apps/notenatelier/promo-ausstieg.mp4",
+      "poster": "media/apps/notenatelier/promo-ausstieg-poster.jpg"
     },
     {
       "id": "komm-zu-uns",
       "title": "Komm zu uns",
-      "length": "0:56",
+      "length": "0:57",
       "text": "Für Chor, Klavier, Flöte, Violine und Cello.",
-      "audio": "media/lieder/komm-zu-uns.mp3",
+      "audio": "media/lieder/komm-zu-uns-2.mp3",
       "cover": "media/lieder/komm-zu-uns.svg",
       "coverAlt": "Fünf Leute stehen mit erhobenen Armen im Kreis, darüber ein Herz",
       "lyrics": [
@@ -59,32 +57,67 @@
           "Komm, komm, komm zu uns.",
           "Der Tag ist früh, noch können wir es retten,",
           "damit morgen es wieder scheint."
+        ],
+        [
+          "Komm, komm zu uns, komm zu uns,",
+          "wir sind schon da. Komm!"
         ]
-      ]
+      ],
+      "video": "media/lieder/komm-zu-uns-video.mp4",
+      "poster": "media/lieder/komm-zu-uns-poster.jpg"
     },
     {
       "id": "marsch",
       "title": "Auf zum Marsch in die Berge",
-      "length": "1:10",
+      "length": "1:12",
       "text": "Für Chor, Saxofon, zwei Flöten, Klavier, Pauke und Streicher.",
-      "audio": "media/lieder/marsch.mp3",
+      "audio": "media/lieder/marsch-2.mp3",
       "cover": "media/lieder/marsch.svg",
       "coverAlt": "Fünf Wanderer mit Rucksack gehen hintereinander einen Berg hinauf",
       "lyrics": [
         [
           "Wir machen uns auf den Weg",
-          "zu dem Marsch in die Berge."
+          "zu dem Marsch in die Berge.",
+          "Rucksack, Stiefel, gute Laune,",
+          "über Wiesen, über Zäune, immer höher!"
+        ],
+        [
+          "Stein und Wurzel, Schritt für Schritt",
+          "und alle mit, bis zum Gipfel!"
+        ],
+        [
+          "Auf, auf, auf!",
+          "Auf zum Marsch in die Berge,",
+          "wir singen dabei!"
+        ],
+        [
+          "Oben sind wir endlich frei,",
+          "Wolken ziehn an uns vorbei. Hey!"
         ]
-      ]
+      ],
+      "video": "media/lieder/marsch-video.mp4",
+      "poster": "media/lieder/marsch-poster.jpg"
     },
     {
       "id": "sonnenaufgang",
       "title": "Sonnenaufgang",
-      "length": "1:29",
+      "length": "1:31",
       "text": "Für Klavier, Trompete, Violine, Cello, Flöte und Sopran.",
-      "audio": "media/lieder/sonnenaufgang.mp3",
+      "audio": "media/lieder/sonnenaufgang-2.mp3",
       "cover": "media/lieder/sonnenaufgang.svg",
-      "coverAlt": "Die Sonne geht über dem Meer auf"
+      "coverAlt": "Die Sonne geht über dem Meer auf",
+      "video": "media/lieder/sonnenaufgang-video.mp4",
+      "poster": "media/lieder/sonnenaufgang-poster.jpg",
+      "lyrics": [
+        [
+          "Noch ist alles still und dunkel,",
+          "doch es dämmert."
+        ],
+        [
+          "Sonne, geh auf!",
+          "Schein über Berge und Meer!"
+        ]
+      ]
     },
     {
       "id": "abgang",
@@ -93,7 +126,9 @@
       "text": "Für Klavier, Bass, Violine, Schlagzeug, Flöte und Cello.",
       "audio": "media/lieder/abgang.mp3",
       "cover": "media/lieder/abgang.svg",
-      "coverAlt": "Jemand mit Hut winkt im Scheinwerferlicht zwischen roten Vorhängen"
+      "coverAlt": "Jemand mit Hut winkt im Scheinwerferlicht zwischen roten Vorhängen",
+      "video": "media/lieder/abgang-video.mp4",
+      "poster": "media/lieder/abgang-poster.jpg"
     }
   ]
 }
