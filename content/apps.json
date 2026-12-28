@@ -146,15 +146,16 @@
     {
       "id": "notenatelier",
       "name": "Karls Notenatelier",
-      "version": "Version 5.2",
+      "version": "Version 5.3",
       "tagline": "Schreib deine eigene Musik.",
       "summary": "Zeichne Noten mit dem Stift oder dem Finger, und die App macht daraus echte Noten. Du komponierst vom Klavierstück bis zum ganzen Orchester mit Chor, stellst alle selbst auf die Bühne, wählst den Raum und hörst dein Lied sofort an. Am besten geht es auf einem Tablet, es läuft aber auch auf Handy und Computer.",
       "features": [
         "Handschrifterkennung für Noten, Pausen, Lautstärken und Bögen",
+        "Klare Stimmen: Sopran, Alt, Tenor und Bass singen deinen Text nah und ohne viel Hall",
         "Chor mit Klang aus echten Stimmen: Konzert-, Kirchen-, Kinder-, Jugend-, Frauen- und Männerchor, 4 bis 100 Sänger",
         "28 Instrumente, fast alle aus echten Aufnahmen, leise klingen sie anders als laut",
         "Bühne zum Selbstaufstellen, im Konzertsaal, Opernhaus, Tonstudio, in der Kirche oder der Kathedrale",
-        "Liedtext direkt unter den Noten, und der Chor singt ihn",
+        "Liedtext direkt unter den Noten",
         "Tempowechsel, Fermaten, Wiederholungen und ein virtueller Dirigent",
         "Vier Beispiellieder, darunter das Rocklied „Lauter als der Regen“, und ganze Abschnitte lassen sich kopieren",
         "Export als MP3, WAV, MIDI, MusicXML, PDF und Projektdatei"
@@ -192,7 +193,7 @@
       "promo": {
         "title": "„Lauter als der Regen“: ein Rocksong aus dem Notenatelier",
         "text": "Das ganze Lied ist in der App entstanden: Chor, Gitarre, Klavier, Bass und Schlagzeug. Du findest es im Notenatelier unter „Meine Lieder“ bei den Beispielliedern und kannst es dort selbst verändern.",
-        "video": "media/apps/notenatelier/promo-rock.mp4",
+        "video": "media/apps/notenatelier/promo-rock2.mp4",
         "poster": "media/apps/notenatelier/promo-rock-poster.jpg"
       }
     },
