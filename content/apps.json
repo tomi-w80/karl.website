@@ -146,12 +146,12 @@
     {
       "id": "notenatelier",
       "name": "Karls Notenatelier",
-      "version": "Version 4.2",
+      "version": "Version 4.3",
       "tagline": "Schreib deine eigene Musik.",
       "summary": "Zeichne Noten mit dem Stift oder dem Finger, und die App macht daraus echte Noten. Du komponierst vom Klavierstück bis zum ganzen Orchester mit Chor, hörst dein Lied sofort an und druckst es als Notenblatt aus. Am besten geht es auf einem Tablet, es läuft aber auch auf Handy und Computer.",
       "features": [
         "Handschrifterkennung für Noten, Pausen, Lautstärken und Bögen",
-        "28 Instrumente, Orchester-Vorlagen und ein Chor, der deinen Liedtext singt",
+        "28 Instrumente, Orchester-Vorlagen und ein Chor mit echtem Chorklang, der deinen Liedtext singt",
         "Lautstärken, Bögen und Wiederholungen, die man auch hört",
         "Liedtext direkt unter den Noten, Solo bis Tutti",
         "Virtuelle Klaviatur, die deinen Rhythmus als Noten mitschreibt",
