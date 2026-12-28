@@ -66,6 +66,7 @@ Screenshots am besten 390 × 844 Pixel (oder doppelt so groß) im Hochformat.
 
 - **Avatar:** Bild nach `src/media/` legen (quadratisch, mindestens 800 × 800) und in `content/site.json`
   unter `developer.avatar` eintragen. Aktuell: `media/karl-avatar.webp` (800 × 800, auf den Kreis zugeschnitten).
+- **Video über alle Apps:** steht unter `tour` in `content/site.json` und kommt vor den Videos der einzelnen Apps.
 - **Promovideo:** MP4 (H.264) nach `src/media/apps/lebenssimulator/promo.mp4` legen, dazu ein Standbild
   `promo-poster.jpg`. Das aktuelle Video (Version 23): animierter Hintergrund und Musik von Higgsfield,
   Screens und Texte mit ffmpeg darübergelegt. Fehlt das Video, zeigt die Homepage stattdessen „Das Video ist gerade in Arbeit“.

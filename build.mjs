@@ -72,12 +72,14 @@ const email = filled(imp.email) ? imp.email : '';
 // Neue Apps stehen in apps.json unten, ihr Video kommt deshalb zuerst
 const promoApps = apps.filter((a) => a.promo).reverse();
 const promoApp = promoApps[0];
+// site.json → tour: Video über alle Apps, steht vor den Videos der einzelnen Apps
+const promos = [...(site.tour?.video ? [{ id: 'tour', name: site.title, url: '#apps', promo: site.tour }] : []), ...promoApps];
 
 function layout({ title, description, body, page }) {
   const fullTitle = title ? `${title} – ${site.title}` : site.title;
   const nav =
     page === 'home'
-      ? `<a href="#apps">Apps</a>${promoApp ? `<a href="#video">${promoApps.length > 1 ? 'Videos' : 'Video'}</a>` : ''}<a href="#karl">Über mich</a>`
+      ? `<a href="#apps">Apps</a>${promos.length ? `<a href="#video">${promos.length > 1 ? 'Videos' : 'Video'}</a>` : ''}<a href="#karl">Über mich</a>`
       : `<a href="/#apps">Apps</a><a href="/#karl">Über mich</a>`;
   return `<!doctype html>
 <html lang="de">
@@ -146,7 +148,7 @@ function hero() {
 </section>`;
 }
 
-const videoSection = () => promoApps.map(promoSection).join('\n');
+const videoSection = () => promos.map(promoSection).join('\n');
 function promoSection(promoApp, i) {
   const id = i ? `video-${promoApp.id}` : 'video';
   const p = promoApp.promo;
