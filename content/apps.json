@@ -146,11 +146,13 @@
     {
       "id": "notenatelier",
       "name": "Karls Notenatelier",
-      "version": "Version 5.3",
+      "version": "Version 6",
       "tagline": "Schreib deine eigene Musik.",
       "summary": "Zeichne Noten mit dem Stift oder dem Finger, und die App macht daraus echte Noten. Du komponierst vom Klavierstück bis zum ganzen Orchester mit Chor, stellst alle selbst auf die Bühne, wählst den Raum und hörst dein Lied sofort an. Am besten geht es auf einem Tablet, es läuft aber auch auf Handy und Computer.",
       "features": [
         "Handschrifterkennung für Noten, Pausen, Lautstärken und Bögen",
+        "Übemodus: deine Stimme lauter und farbig, langsamer, schwere Stellen in Schleife, mit Anfangston und Einzählen",
+        "Das ganze Lied mit einem Tipp höher oder tiefer, passend zum Singen",
         "Klare Stimmen: Sopran, Alt, Tenor und Bass singen deinen Text nah und ohne viel Hall",
         "Chor mit Klang aus echten Stimmen: Konzert-, Kirchen-, Kinder-, Jugend-, Frauen- und Männerchor, 4 bis 100 Sänger",
         "28 Instrumente, fast alle aus echten Aufnahmen, leise klingen sie anders als laut",
@@ -177,12 +179,12 @@
       "screenshotFormat": "landscape",
       "screenshots": [
         {
-          "src": "media/apps/notenatelier/screen-v5-buehne.jpg",
-          "alt": "Raum und Bühne: Im Konzertsaal stehen Klavier, Streicher, Chor und Pauke an selbst gewählten Plätzen"
+          "src": "media/apps/notenatelier/screen-v6-ueben.jpg",
+          "alt": "Übemodus: Der Tenor ist blau hervorgehoben, zwei Takte laufen mit 75 Prozent Tempo in Schleife"
         },
         {
-          "src": "media/apps/notenatelier/screen-v5-chor.jpg",
-          "alt": "Chorpartitur von „Alle Vögel sind schon da“, daneben die Auswahl zwischen sechs Chören"
+          "src": "media/apps/notenatelier/screen-v6-buehne.jpg",
+          "alt": "Raum und Bühne: Im Konzertsaal stehen Streicher, Bläser, Chor, Harfe und Pauke, alle zum Verschieben"
         },
         {
           "src": "media/apps/notenatelier/screen-handschrift.jpg",
