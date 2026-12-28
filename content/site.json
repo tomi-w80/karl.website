@@ -35,13 +35,20 @@
     "logRetentionDays": 7,
     "ipAnonymized": true,
     "supervisoryAuthority": "Landesbeauftragte für den Datenschutz Sachsen-Anhalt, Otto-von-Guericke-Straße 34a, 39104 Magdeburg",
-    "lastUpdated": "2026-12-27"
+    "lastUpdated": "2026-12-28"
   },
   "links": {
     "github": "https://github.com/tomi-w80"
   },
   "news": {
-    "text": "Neu: Karl Party mit Vulkan",
-    "href": "#app-party"
+    "text": "Neu: Notenatelier 5 mit echtem Chor",
+    "href": "#app-notenatelier"
+  },
+  "tour": {
+    "_hinweis": "Video, das alle Apps vorstellt. Steht über den Videos der einzelnen Apps.",
+    "title": "Alle meine Apps in einer Minute",
+    "text": "Ein Leben von Anfang an spielen, Wichtel jagen, mit Freunden raten, zusammen feiern und eigene Musik schreiben: So sieht es in meinen Apps aus. Die Musik im Video kommt aus dem Notenatelier.",
+    "video": "media/tour/karls-apps.mp4",
+    "poster": "media/tour/karls-apps-poster.jpg"
   }
 }
