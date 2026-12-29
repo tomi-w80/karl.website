@@ -627,6 +627,10 @@ p {
   font-weight: 700;
   color: var(--violet);
 }
+.songs-rights {
+  margin: 2rem 0 0;
+  font-weight: 600;
+}
 .song-note {
   margin: 0.35rem 0 0;
   color: var(--ink-soft);
