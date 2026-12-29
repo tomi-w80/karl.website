@@ -146,10 +146,11 @@
     {
       "id": "notenatelier",
       "name": "Karls Notenatelier",
-      "version": "Version 7",
+      "version": "Version 8",
       "tagline": "Schreib deine eigene Musik.",
-      "summary": "Summ eine Melodie oder zeichne sie mit dem Stift, und die App macht daraus echte Noten. Wenn du magst, schreibt sie gleich ein ganzes Orchester dazu. Du komponierst vom Klavierstück bis zum ganzen Orchester mit Chor, stellst alle selbst auf die Bühne, wählst den Raum und hörst dein Lied sofort an. Am besten geht es auf einem Tablet, es läuft aber auch auf Handy und Computer.",
+      "summary": "Fotografiere ein Notenblatt, summ eine Melodie oder zeichne sie mit dem Stift, und die App macht daraus echte Noten. Wenn du magst, schreibt sie gleich ein ganzes Orchester dazu. Du komponierst vom Klavierstück bis zum ganzen Orchester mit Chor, stellst alle selbst auf die Bühne, wählst den Raum und hörst dein Lied sofort an. Am besten geht es auf einem Tablet, es läuft aber auch auf Handy und Computer.",
       "features": [
+        "Noten fotografieren: Die App liest gedruckte Notenblätter vom Foto oder aus einem eingefügten Bild und spielt sie vor",
         "Summen statt schreiben: Du summst, singst oder pfeifst, und die App schreibt die Noten. Sogar Trommeln mit dem Mund geht",
         "Automatische Begleitung vom Klavier über Rock bis zum großen Orchester, mit Akkorden zum Tauschen",
         "Stimmsatz: Aus einer Melodie werden vier Stimmen für Chor, Streicher, Blech oder Holzbläser",
@@ -181,6 +182,10 @@
       "screenshotFormat": "landscape",
       "screenshots": [
         {
+          "src": "media/apps/notenatelier/screen-v8-foto.jpg",
+          "alt": "Noten fotografieren: oben das Foto vom Notenblatt, darunter dieselben Takte als echte Noten"
+        },
+        {
           "src": "media/apps/notenatelier/screen-v7-summen.jpg",
           "alt": "Summen: Die gesummte Melodie leuchtet als Linie auf den Notenlinien, daraus entstehen Noten"
         },
@@ -197,7 +202,7 @@
           "alt": "Handschriftmodus: Eine mit dem Stift gezeichnete Note auf vergrößerten Notenlinien"
         }
       ],
-      "privacyNote": "Deine Lieder, Sicherungskopien und Einstellungen werden nur im Browser auf deinem Gerät gespeichert (IndexedDB und Local Storage). Auch der Gesang des Chors und die Handschrifterkennung laufen vollständig auf deinem Gerät; was die Erkennung aus deinen Korrekturen lernt, bleibt dort. Das Mikrofon benutzt die App nur, wenn du beim Summen auf „Aufnehmen“ tippst und es im Browser erlaubst. Die Aufnahme wird auf deinem Gerät ausgewertet, nicht gespeichert und nicht verschickt. Für den Offline-Modus legt die App ihre Dateien und Klänge im Browser-Cache ab. Es gibt kein Konto, und nichts davon wird an den Server übertragen. Exportierte Dateien entstehen auf deinem Gerät, und du entscheidest, wem du sie gibst. Wenn du die Websitedaten im Browser löschst, sind auch die Lieder weg.",
+      "privacyNote": "Deine Lieder, Sicherungskopien und Einstellungen werden nur im Browser auf deinem Gerät gespeichert (IndexedDB und Local Storage). Auch der Gesang des Chors und die Handschrifterkennung laufen vollständig auf deinem Gerät; was die Erkennung aus deinen Korrekturen lernt, bleibt dort. Das Mikrofon benutzt die App nur, wenn du beim Summen auf „Aufnehmen“ tippst und es im Browser erlaubst. Die Aufnahme wird auf deinem Gerät ausgewertet, nicht gespeichert und nicht verschickt. Auch ein Foto von einem Notenblatt liest die App nur auf deinem Gerät. Es wird nicht verschickt und in der App nicht gespeichert, nur die Noten bleiben. Für den Offline-Modus legt die App ihre Dateien und Klänge im Browser-Cache ab. Es gibt kein Konto, und nichts davon wird an den Server übertragen. Exportierte Dateien entstehen auf deinem Gerät, und du entscheidest, wem du sie gibst. Wenn du die Websitedaten im Browser löschst, sind auch die Lieder weg.",
       "promo": {
         "title": "„Der Ausstieg“: ein eigenes Lied von Karl",
         "text": "Alle Noten hat Karl selbst im Notenatelier geschrieben, für Klavier, Bläser, Streicher und Chor. Es geht um jemanden, der jeden Morgen im selben Zug sitzt und eines Tages einfach aussteigt.",
