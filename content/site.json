@@ -35,14 +35,14 @@
     "logRetentionDays": 7,
     "ipAnonymized": true,
     "supervisoryAuthority": "Landesbeauftragte für den Datenschutz Sachsen-Anhalt, Otto-von-Guericke-Straße 34a, 39104 Magdeburg",
-    "lastUpdated": "2026-12-28"
+    "lastUpdated": "2026-12-29"
   },
   "links": {
     "github": "https://github.com/tomi-w80"
   },
   "news": {
-    "text": "Neu: Ich singe meine Lieder selbst",
-    "href": "/lieder"
+    "text": "Neu: Summ ein Lied, die App schreibt die Noten",
+    "href": "#app-notenatelier"
   },
   "tour": {
     "_hinweis": "Video, das alle Apps vorstellt. Steht über den Videos der einzelnen Apps.",
