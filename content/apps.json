@@ -146,11 +146,12 @@
     {
       "id": "notenatelier",
       "name": "Karls Notenatelier",
-      "version": "Version 8",
+      "version": "Version 8.1",
       "tagline": "Schreib deine eigene Musik.",
       "summary": "Fotografiere ein Notenblatt, summ eine Melodie oder zeichne sie mit dem Stift, und die App macht daraus echte Noten. Wenn du magst, schreibt sie gleich ein ganzes Orchester dazu. Du komponierst vom Klavierstück bis zum ganzen Orchester mit Chor, stellst alle selbst auf die Bühne, wählst den Raum und hörst dein Lied sofort an. Am besten geht es auf einem Tablet, es läuft aber auch auf Handy und Computer.",
       "features": [
         "Noten fotografieren: Die App liest gedruckte Notenblätter vom Foto oder aus einem eingefügten Bild und spielt sie vor",
+        "Takte kopieren: Takt antippen, auf andere Instrumente ziehen, und alle spielen dieselben Noten",
         "Summen statt schreiben: Du summst, singst oder pfeifst, und die App schreibt die Noten. Sogar Trommeln mit dem Mund geht",
         "Automatische Begleitung vom Klavier über Rock bis zum großen Orchester, mit Akkorden zum Tauschen",
         "Stimmsatz: Aus einer Melodie werden vier Stimmen für Chor, Streicher, Blech oder Holzbläser",
@@ -184,6 +185,10 @@
         {
           "src": "media/apps/notenatelier/screen-v8-foto.jpg",
           "alt": "Noten fotografieren: oben das Foto vom Notenblatt, darunter dieselben Takte als echte Noten"
+        },
+        {
+          "src": "media/apps/notenatelier/screen-v81-kopieren.jpg",
+          "alt": "Takte kopieren: Zwei Takte der Flöte werden auf Saxofon, Trompete und Posaune gezogen"
         },
         {
           "src": "media/apps/notenatelier/screen-v7-summen.jpg",
