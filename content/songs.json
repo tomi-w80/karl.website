@@ -1,8 +1,20 @@
 {
   "_hinweis": "Seite /lieder: Karls eigene Lieder, das oberste zuerst. audio, cover, video und poster liegen in src/media. lyrics: Strophen als Listen von Zeilen. video (mit poster), lyrics, links und note sind optional; ohne video steht das cover da.",
   "title": "Karls Lieder",
+  "rights": "Die Lieder sind von Karl Warnecke. Kopieren und Veröffentlichen nur mit Erlaubnis.",
   "intro": "Diese Lieder habe ich selbst im Notenatelier komponiert. Bei vier davon singe ich auch selbst, und der Computer hat meine Stimme auf die richtigen Töne geschoben.",
   "songs": [
+    {
+      "id": "neuanfang",
+      "title": "Der Neuanfang",
+      "length": "2:19",
+      "text": "Für Klavier, Flöte, Posaune, Saxofon, Oboe, Violine, Bratsche, Cello und Kontrabass.",
+      "audio": "media/lieder/neuanfang.mp3",
+      "cover": "media/lieder/neuanfang.svg",
+      "coverAlt": "Jemand mit gelbem Mantel und Koffer steht neben einem blühenden Baum",
+      "video": "media/lieder/neuanfang-video.mp4",
+      "poster": "media/lieder/neuanfang-poster.jpg"
+    },
     {
       "id": "ausstieg",
       "title": "Der Ausstieg",

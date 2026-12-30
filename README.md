@@ -69,6 +69,9 @@ Die Seite `/lieder` entsteht aus `content/songs.json`. Neues Lied: MP3 (aus dem 
 und quadratisches Cover nach `src/media/lieder/` legen und in `songs` eintragen. `lyrics`, `links` und `note` sind optional.
 Mit `video` und `poster` steht statt des Covers das Video da. Geänderte Tondateien und Videos brauchen einen neuen Namen (Cache).
 
+**Rechte:** Die Lieder sind von Karl Warnecke. Kopieren und Veröffentlichen nur mit Erlaubnis. Noten, Texte, Tondateien, Cover
+und Videos in `src/media/lieder/` sowie das Video `src/media/apps/notenatelier/promo-ausstieg.mp4` gehören nicht zur GPL dieses Projekts.
+
 ## Avatar und Promovideo
 
 - **Avatar:** Bild nach `src/media/` legen (quadratisch, mindestens 800 × 800) und in `content/site.json`

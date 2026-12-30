@@ -267,7 +267,7 @@ const liederSeite = layout({
 <p class="lead">${esc(lieder.intro)}</p>
 </header>
 ${lieder.songs.map(songItem).join('\n')}
-</div>`,
+${lieder.rights ? `<p class="songs-rights">${esc(lieder.rights)}</p>\n` : ''}</div>`,
 });
 
 // ---------- Impressum ----------
