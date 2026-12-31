@@ -5,6 +5,18 @@
   "intro": "Diese Lieder habe ich selbst im Notenatelier komponiert. Bei vier davon singe ich auch selbst, und der Computer hat meine Stimme auf die richtigen Töne geschoben.",
   "songs": [
     {
+      "id": "kampf",
+      "title": "Der Kampf in einer anderen Welt",
+      "length": "3:12",
+      "text": "Für Klavier, zwei Flöten, zwei Violinen, Bratsche, Cello, Kontrabass, Harfe und Pauke. Das Video dazu ist ein kleiner 3D-Film: Jemand landet in einer anderen Welt, findet Freunde und muss für den König in die Arena.",
+      "audio": "media/lieder/kampf.mp3",
+      "cover": "media/lieder/kampf.svg",
+      "coverAlt": "Rotes Schild und Schwert vor einer großen Sonne, daneben schwebende Inseln",
+      "note": "Im Video hörst du zusätzlich leise Geräusche. Figuren und Bewegungen sind aus freien Vorlagen gebaut, unter anderem MakeHuman und die Bewegungsdaten der CMU (mocap.cs.cmu.edu).",
+      "video": "media/lieder/kampf-video.mp4",
+      "poster": "media/lieder/kampf-poster.jpg"
+    },
+    {
       "id": "neuanfang",
       "title": "Der Neuanfang",
       "length": "2:19",
