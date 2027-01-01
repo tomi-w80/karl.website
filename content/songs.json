@@ -5,6 +5,18 @@
   "intro": "Diese Lieder habe ich selbst im Notenatelier komponiert. Bei vier davon singe ich auch selbst, und der Computer hat meine Stimme auf die richtigen Töne geschoben.",
   "songs": [
     {
+      "id": "auferstanden",
+      "title": "Wieder Auferstanden",
+      "length": "2:21",
+      "text": "Für Klavier, Flöte, Saxofon, Posaune, Trompete, Harfe, Violine, Bratsche, Cello, Kontrabass und Pauke. Das Video dazu ist ein 3D-Film: Eine Frau fährt nachts durch den Regen, hat einen Unfall und trifft im Himmel ihren Hund wieder.",
+      "audio": "media/lieder/auferstanden.mp3",
+      "cover": "media/lieder/auferstanden.svg",
+      "coverAlt": "Eine Straße führt in eine helle Sonne unter einem Regenbogen, davor sitzen eine Frau und ihr Hund",
+      "note": "Im Video hörst du zusätzlich leise Geräusche. Das Automodell ist „Car Concept“ von Eric Chadwick und der Darmstadt Graphics Group (Lizenz CC BY 4.0, creativecommons.org/licenses/by/4.0), für den Film angepasst. Die Tiere sind von Quaternius, die Figuren aus MakeHuman und die Bewegungen zum Teil aus den Daten der CMU (mocap.cs.cmu.edu).",
+      "video": "media/lieder/auferstanden-video.mp4",
+      "poster": "media/lieder/auferstanden-poster.jpg"
+    },
+    {
       "id": "kampf",
       "title": "Der Kampf in einer anderen Welt",
       "length": "3:12",
